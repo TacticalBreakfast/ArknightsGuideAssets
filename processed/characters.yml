@@ -3638,6 +3638,14 @@
   stars: ★★★★★
   profession_name: Caster
   sub_profession_name: Mech-accord Caster
+- id: char_4241_renatu
+  name: Renature
+  rarity: TIER_5
+  profession: MEDIC
+  sub_profession: incantationmedic
+  stars: ★★★★★
+  profession_name: Medic
+  sub_profession_name: Incantation Medic
 - id: char_4169_caledo
   name: Caleido
   rarity: TIER_5
@@ -3646,6 +3654,14 @@
   stars: ★★★★★
   profession_name: Defender
   sub_profession_name: Primal Protector
+- id: char_4240_roland
+  name: Roland
+  rarity: TIER_5
+  profession: SNIPER
+  sub_profession: mechanizedrifleman
+  stars: ★★★★★
+  profession_name: Sniper
+  sub_profession_name: unknown
 - id: char_393_toledo
   name: de Toledo
   rarity: TIER_5
@@ -3694,6 +3710,14 @@
   stars: ★★★★★★
   profession_name: Caster
   sub_profession_name: Blast Caster
+- id: char_4152_morphs
+  name: Morpheus
+  rarity: TIER_6
+  profession: CASTER
+  sub_profession: soulcaster
+  stars: ★★★★★★
+  profession_name: Caster
+  sub_profession_name: Shaper Caster
 - id: char_4246_dminon
   name: Территория
   rarity: TIER_6
