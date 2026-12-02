@@ -32,8 +32,11 @@ jobs:
         # The key machine-translates new pack names (see "Machine translation"
         # in parse_shop_packs.py). Optional: without it, or if the API fails,
         # names are left untranslated and the next run tries again.
+        # JINA_API_KEY authenticates the r.jina.ai proxy used for prts.wiki,
+        # which refuses keyless requests for it (HTTP 401) since Dec 2026.
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          JINA_API_KEY: ${{ secrets.JINA_API_KEY }}
         run: python3 parse_shop_packs.py
 
       - name: Commit and Push Output

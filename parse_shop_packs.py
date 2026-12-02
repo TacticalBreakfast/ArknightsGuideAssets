@@ -30,7 +30,10 @@ The wiki scrape depends on:
      be fetched directly from a GitHub Actions runner. r.jina.ai is a free,
      third-party, unaffiliated service being used as a workaround; it could
      rate-limit, serve a stale cache, change behavior, or disappear entirely
-     without warning (it returned HTTP 422 on 2026-11-10). There is no
+     without warning (it returned HTTP 422 on 2026-11-10). Since Dec 2026
+     it refuses keyless requests for this page (HTTP 401), so requests send
+     the JINA_API_KEY Actions secret as a Bearer token. A free key covers
+     years of monthly runs (~115k tokens per fetch). There is no
      first-party alternative currently known.
 yituliu's API is unofficial too (see "Source 2"). If a source shows as
 "SOURCE FAILED" in the run log, check those before assuming a bug here.
@@ -95,7 +98,13 @@ OUTPUT_PATH = Path("processed/shop_packs.json")
 
 
 def fetch_wikitext() -> str:
-    req = urllib.request.Request(FETCH_URL, headers={"User-Agent": "Mozilla/5.0"})
+    headers = {"User-Agent": "Mozilla/5.0"}
+    # r.jina.ai answers keyless requests for this page with HTTP 401, so send
+    # the key when it's set (the workflow passes the JINA_API_KEY secret).
+    # Without it the request is still tried, keyless.
+    if os.environ.get("JINA_API_KEY"):
+        headers["Authorization"] = f"Bearer {os.environ['JINA_API_KEY']}"
+    req = urllib.request.Request(FETCH_URL, headers=headers)
     with urllib.request.urlopen(req, timeout=60) as resp:
         text = resp.read().decode("utf-8")
     if len(text) < 10000:
