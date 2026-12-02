@@ -1703,7 +1703,7 @@
     ],
     "otherItems": [],
     "contentsSource": "inferred",
-    "contentsInferredFrom": "狙击芯片礼包 2026-06-01"
+    "contentsInferredFrom": "狙击芯片礼包 2024-08-01"
   },
   {
     "name": "狩猎特训组合包",
@@ -2287,7 +2287,7 @@
     ],
     "otherItems": [],
     "contentsSource": "inferred",
-    "contentsInferredFrom": "术师芯片礼包 2026-07-10"
+    "contentsInferredFrom": "术师芯片礼包 2024-11-01"
   },
   {
     "name": "沉沦秘境组合包",
@@ -2883,7 +2883,7 @@
     ],
     "otherItems": [],
     "contentsSource": "inferred",
-    "contentsInferredFrom": "重装芯片礼包 2026-08-01"
+    "contentsInferredFrom": "重装芯片礼包 2024-02-01"
   },
   {
     "name": "高级特训意向礼包",
@@ -3603,7 +3603,7 @@
     ],
     "otherItems": [],
     "contentsSource": "inferred",
-    "contentsInferredFrom": "近卫芯片礼包 2026-10-09"
+    "contentsInferredFrom": "近卫芯片礼包 2026-04-07"
   },
   {
     "name": "黑流树海特训组合",
@@ -3978,6 +3978,35 @@
     "contentsSource": "yituliu"
   },
   {
+    "name": "月夜梦城资金箱",
+    "enName": null,
+    "goodId": null,
+    "priceCNY": 45,
+    "startDate": "2026-11-01T12:00:00+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
+    "event": {
+      "id": "act55side",
+      "name": "时间啊，向前！"
+    },
+    "items": [
+      {
+        "id": "4002",
+        "name": "至纯源石",
+        "enName": "Originite Prime",
+        "count": 13
+      },
+      {
+        "id": "4001",
+        "name": "龙门币",
+        "enName": "LMD",
+        "count": 300000
+      }
+    ],
+    "otherItems": [],
+    "contentsSource": "yituliu",
+    "mtlName": "Moonlit Dream City Funding Box"
+  },
+  {
     "name": "特训意向礼包",
     "enName": "Special Training Pack",
     "goodId": "GP_Once_509",
@@ -4248,7 +4277,7 @@
     ],
     "otherItems": [],
     "contentsSource": "inferred",
-    "contentsInferredFrom": "近卫芯片礼包 2026-10-09"
+    "contentsInferredFrom": "近卫芯片礼包 2026-04-07"
   },
   {
     "name": "高级特训意向礼包",
