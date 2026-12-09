@@ -3,9 +3,11 @@ name: Sparse Checkout and Sync JSONs
 on:
   # Allows you to trigger the workflow manually from the GitHub UI
   workflow_dispatch:
-  # Optional: Run on a schedule (e.g., every day at midnight)
+  # Normally dispatched by gamedata-watch on the home server (ICAUtilities repo)
+  # minutes after upstream changes; this weekly run is only a backstop in case
+  # that box is down.
   schedule:
-    - cron: '0 8 * * *'
+    - cron: '0 8 * * 1'   # 08:00 UTC Mondays
 
 jobs:
   sync-directories:
