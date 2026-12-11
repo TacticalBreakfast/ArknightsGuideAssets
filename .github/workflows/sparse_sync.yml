@@ -3,9 +3,11 @@ name: Sparse Checkout and Sync
 on:
   # Allows you to trigger the workflow manually from the GitHub UI
   workflow_dispatch:
-  # Optional: Run on a schedule (e.g., every day at midnight)
+  # Normally dispatched by gamedata-watch on the home server (ICAUtilities repo)
+  # once an upstream client update touching these folders is complete; this
+  # weekly run is only a backstop in case that box is down.
   schedule:
-    - cron: '0 10 * * *'
+    - cron: '0 10 * * 1'   # 10:00 UTC Mondays
 
 jobs:
   sync-directories:
