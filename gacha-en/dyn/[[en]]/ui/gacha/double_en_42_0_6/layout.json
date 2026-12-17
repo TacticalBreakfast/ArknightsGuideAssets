@@ -31,8 +31,8 @@
       "active": true,
       "sprite": "bk",
       "anchoredPosition": [
-        9.0,
-        4.0
+        2.3,
+        -25.9
       ],
       "sizeDelta": [
         1182.0,
@@ -203,8 +203,8 @@
       "name": "button_part",
       "active": true,
       "anchoredPosition": [
-        -25.57,
-        46.49
+        -29.86,
+        15.79
       ],
       "sizeDelta": [
         100.0,
@@ -232,8 +232,8 @@
           "active": true,
           "sprite": "char2",
           "anchoredPosition": [
-            70.71,
-            -91.7
+            68.0,
+            -90.4
           ],
           "sizeDelta": [
             676.0,
@@ -317,8 +317,8 @@
                   "active": true,
                   "sprite": "char1",
                   "anchoredPosition": [
-                    -275.79,
-                    -0.2
+                    -277.3,
+                    0.0
                   ],
                   "sizeDelta": [
                     971.0,
@@ -491,8 +491,8 @@
           "name": "flag_container",
           "active": true,
           "anchoredPosition": [
-            -298.86,
-            -274.01
+            -303.48,
+            -247.36
           ],
           "sizeDelta": [
             592.85,
@@ -519,8 +519,8 @@
           "name": "container",
           "active": true,
           "anchoredPosition": [
-            -325.03,
-            -197.0
+            -320.0,
+            -199.0
           ],
           "sizeDelta": [
             100.0,
@@ -632,7 +632,7 @@
                   "active": true,
                   "anchoredPosition": [
                     -188.1,
-                    -134.4
+                    -114.81
                   ],
                   "sizeDelta": [
                     160.0,
@@ -717,11 +717,11 @@
                   "name": "panel_countdown",
                   "active": false,
                   "anchoredPosition": [
-                    260.1,
-                    -112.6
+                    249.0,
+                    -97.5
                   ],
                   "sizeDelta": [
-                    250.0,
+                    275.0,
                     30.0
                   ],
                   "anchorMin": [
@@ -745,11 +745,11 @@
                       "name": "layout_group",
                       "active": true,
                       "anchoredPosition": [
-                        -0.2,
+                        0.0,
                         0.0
                       ],
                       "sizeDelta": [
-                        228.84,
+                        152.62,
                         30.0
                       ],
                       "anchorMin": [
@@ -773,20 +773,20 @@
                           "name": "const_countdown",
                           "active": true,
                           "anchoredPosition": [
-                            0.0,
-                            0.0
+                            71.9,
+                            -15.0
                           ],
                           "sizeDelta": [
-                            0.0,
+                            143.79,
                             30.0
                           ],
                           "anchorMin": [
                             0.0,
-                            0.0
+                            1.0
                           ],
                           "anchorMax": [
                             0.0,
-                            0.0
+                            1.0
                           ],
                           "pivot": [
                             0.5,
@@ -801,8 +801,8 @@
                           "name": "text_countdown",
                           "active": true,
                           "anchoredPosition": [
-                            0.0,
-                            0.0
+                            152.62,
+                            -15.0
                           ],
                           "sizeDelta": [
                             0.0,
@@ -810,11 +810,11 @@
                           ],
                           "anchorMin": [
                             0.0,
-                            0.0
+                            1.0
                           ],
                           "anchorMax": [
                             0.0,
-                            0.0
+                            1.0
                           ],
                           "pivot": [
                             0.5,
@@ -837,8 +837,8 @@
           "name": "spine_container",
           "active": true,
           "anchoredPosition": [
-            -447.29,
-            124.3
+            -458.0,
+            127.0
           ],
           "sizeDelta": [
             162.0,
@@ -896,8 +896,8 @@
           "active": true,
           "sprite": "up",
           "anchoredPosition": [
-            -297.79,
-            -162.2
+            -299.6,
+            -169.5
           ],
           "sizeDelta": [
             661.0,
@@ -953,8 +953,8 @@
               "active": true,
               "sprite": "name1",
               "anchoredPosition": [
-                -276.29,
-                8.3
+                -438.3,
+                45.6
               ],
               "sizeDelta": [
                 220.0,
@@ -982,8 +982,8 @@
               "active": true,
               "sprite": "name2",
               "anchoredPosition": [
-                -2.29,
-                -42.7
+                4.5,
+                -41.4
               ],
               "sizeDelta": [
                 220.0,
@@ -1011,8 +1011,8 @@
               "active": true,
               "sprite": "name3",
               "anchoredPosition": [
-                516.6,
-                91.66
+                523.68,
+                98.0
               ],
               "sizeDelta": [
                 155.0,
@@ -1040,8 +1040,8 @@
               "active": true,
               "sprite": "name5",
               "anchoredPosition": [
-                383.71,
-                34.8
+                357.7,
+                28.0
               ],
               "sizeDelta": [
                 228.0,
@@ -1069,8 +1069,8 @@
               "active": true,
               "sprite": "name4",
               "anchoredPosition": [
-                239.71,
-                -10.2
+                228.7,
+                -17.0
               ],
               "sizeDelta": [
                 204.0,
@@ -1966,8 +1966,8 @@
               "name": "click_button (1)",
               "active": true,
               "anchoredPosition": [
-                -406.29,
-                -27.7
+                -410.8,
+                -32.0
               ],
               "sizeDelta": [
                 238.0,
@@ -2024,8 +2024,8 @@
               "name": "click_button (2)",
               "active": true,
               "anchoredPosition": [
-                -268.44,
-                90.67
+                -271.5,
+                86.57
               ],
               "sizeDelta": [
                 238.0,
