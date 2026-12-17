@@ -1184,7 +1184,7 @@
                   "sprite": "gacha_text",
                   "anchoredPosition": [
                     44.1,
-                    3.5
+                    -5.1
                   ],
                   "sizeDelta": [
                     347.0,
@@ -1791,11 +1791,11 @@
                   "active": true,
                   "anchoredPosition": [
                     33.6,
-                    -9.14
+                    -8.83
                   ],
                   "sizeDelta": [
                     136.85,
-                    28.28
+                    28.9
                   ],
                   "anchorMin": [
                     0.5,
@@ -1820,11 +1820,11 @@
               "name": "gacha_const_text_ten",
               "active": true,
               "anchoredPosition": [
-                465.64,
-                -257.6
+                478.2,
+                -256.0
               ],
               "sizeDelta": [
-                196.87,
+                160.0,
                 42.7
               ],
               "anchorMin": [
@@ -1848,11 +1848,11 @@
               "name": "gacha_const_text",
               "active": true,
               "anchoredPosition": [
-                263.87,
-                -257.6
+                278.4,
+                -256.0
               ],
               "sizeDelta": [
-                189.05,
+                160.0,
                 42.7
               ],
               "anchorMin": [

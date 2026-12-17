@@ -1821,11 +1821,11 @@
               "name": "gacha_const_text_ten",
               "active": true,
               "anchoredPosition": [
-                463.75,
-                -258.6
+                478.2,
+                -256.0
               ],
               "sizeDelta": [
-                193.1,
+                160.0,
                 42.7
               ],
               "anchorMin": [
@@ -1849,11 +1849,11 @@
               "name": "gacha_const_text",
               "active": true,
               "anchoredPosition": [
-                267.1,
-                -256.9
+                278.4,
+                -256.0
               ],
               "sizeDelta": [
-                186.0,
+                160.0,
                 42.7
               ],
               "anchorMin": [
