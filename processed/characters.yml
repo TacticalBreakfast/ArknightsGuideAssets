@@ -2270,6 +2270,14 @@
   stars: ★★★★★
   profession_name: Supporter
   sub_profession_name: Ritualist
+- id: char_4234_pedro
+  name: Pedro
+  rarity: TIER_5
+  profession: SUPPORT
+  sub_profession: supportiveranger
+  stars: ★★★★★
+  profession_name: Supporter
+  sub_profession_name: Supportive Ranger
 - id: char_215_mantic
   name: Manticore
   rarity: TIER_5
@@ -2624,6 +2632,14 @@
   sub_profession_name: Agent
 - id: char_134_ifrit
   name: Ifrit
+  rarity: TIER_6
+  profession: CASTER
+  sub_profession: blastcaster
+  stars: ★★★★★★
+  profession_name: Caster
+  sub_profession_name: Blast Caster
+- id: char_4229_aphris
+  name: Aphrissa
   rarity: TIER_6
   profession: CASTER
   sub_profession: blastcaster
@@ -3677,15 +3693,7 @@
   sub_profession: supportiveranger
   stars: ★★★★★
   profession_name: Supporter
-  sub_profession_name: unknown
-- id: char_4234_pedro
-  name: Pedro
-  rarity: TIER_5
-  profession: SUPPORT
-  sub_profession: supportiveranger
-  stars: ★★★★★
-  profession_name: Supporter
-  sub_profession_name: unknown
+  sub_profession_name: Supportive Ranger
 - id: char_4244_tocka
   name: Тоска
   rarity: TIER_6
@@ -3693,7 +3701,7 @@
   sub_profession: supportiveranger
   stars: ★★★★★★
   profession_name: Supporter
-  sub_profession_name: unknown
+  sub_profession_name: Supportive Ranger
 - id: char_4232_hbound
   name: Homebound
   rarity: TIER_5
@@ -3702,14 +3710,6 @@
   stars: ★★★★★
   profession_name: Specialist
   sub_profession_name: Alchemist
-- id: char_4229_aphris
-  name: Aphrissa
-  rarity: TIER_6
-  profession: CASTER
-  sub_profession: blastcaster
-  stars: ★★★★★★
-  profession_name: Caster
-  sub_profession_name: Blast Caster
 - id: char_4152_morphs
   name: Morpheus
   rarity: TIER_6
