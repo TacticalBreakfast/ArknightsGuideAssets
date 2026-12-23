@@ -3254,6 +3254,14 @@
   stars: ★★★★★★
   profession_name: Defender
   sub_profession_name: Sentry Protector
+- id: char_4230_mcnist
+  name: Mechanist
+  rarity: TIER_6
+  profession: TANK
+  sub_profession: shotprotector
+  stars: ★★★★★★
+  profession_name: Defender
+  sub_profession_name: Sentry Protector
 - id: char_2026_yu
   name: Yu
   rarity: TIER_6
@@ -3750,14 +3758,6 @@
   stars: ★★★★★★
   profession_name: Defender
   sub_profession_name: Juggernaut
-- id: char_4230_mcnist
-  name: Mechanist
-  rarity: TIER_6
-  profession: TANK
-  sub_profession: shotprotector
-  stars: ★★★★★★
-  profession_name: Defender
-  sub_profession_name: Sentry Protector
 - id: char_4235_thumpy
   name: Thumpy
   rarity: TIER_6
