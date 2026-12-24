@@ -1,0 +1,84 @@
+name: Process Gold Shop
+
+# Keeps processed/gold_shop.json (see parse_gold_shop.py) up to date.
+#
+# New EN banners arrive through the JSON sync, whose push of
+# excel-en/gacha_table.json starts Fetch EN Gacha Images. This waits for that
+# run to finish instead of using the same push: trigger, since Standard
+# operators can only be read from the pictures it commits. It runs even if the
+# fetch failed, so Kernel banners (plain data) are never held up; a Standard one
+# is then listed under "attention" until a later run finds its pictures.
+#
+# Edits to the overrides run it directly. A mistake in that file fails the run,
+# which emails whoever pushed it, and leaves gold_shop.json as it was.
+on:
+  workflow_run:
+    workflows: ['Fetch EN Gacha Images']
+    types: [completed]
+  push:
+    paths:
+      - 'gamedata-manual/gold_shop_overrides.csv'
+      - 'gamedata-manual/gold_shop_history.csv'
+      - 'parse_gold_shop.py'
+  workflow_dispatch:
+
+concurrency:
+  group: process-gold-shop
+
+jobs:
+  process:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+        with:
+          # The branch's newest commit, not the one that triggered this run:
+          # the fetch has just pushed the pictures on top of it.
+          ref: ${{ github.ref_name }}
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+
+      # Local text recognition; the models come with the package. Pinned, so
+      # that names don't start reading differently on their own.
+      - name: Install Dependencies
+        run: pip install rapidocr==3.10.1 onnxruntime==1.32.0
+
+      - name: Run Gold Shop Parser
+        run: python3 parse_gold_shop.py --summary "$RUNNER_TEMP/summary.txt"
+
+      - name: Commit and Push Output
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add processed/gold_shop.json
+
+          if git diff --staged --quiet; then
+            echo "No changes to gold_shop.json. Nothing to commit."
+          else
+            echo "Changes found. Committing and pushing..."
+            # The message lists new banners, assumed shop 5*s and anything that
+            # needs attention.
+            git commit -F "$RUNNER_TEMP/summary.txt"
+
+            BRANCH=$(git rev-parse --abbrev-ref HEAD)
+            for attempt in 1 2 3 4 5; do
+              if git push origin "HEAD:$BRANCH"; then
+                break
+              fi
+              if [ "$attempt" -eq 5 ]; then
+                echo "Failed to push after 5 attempts."
+                exit 1
+              fi
+              # Other bot workflows may push to the same branch first -- each
+              # only touches its own output paths, so rebasing onto the new tip
+              # and retrying resolves the conflict.
+              echo "Push rejected (attempt $attempt/5), rebasing onto latest and retrying..."
+              git fetch origin "$BRANCH"
+              git rebase "origin/$BRANCH"
+            done
+          fi

@@ -1,0 +1,3005 @@
+{
+  "schema": 1,
+  "server": "en",
+  "banners": [
+    {
+      "id": "DOUBLE_EN_43_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2027-01-01T11:00Z",
+      "end": "2027-01-15T10:59Z",
+      "shop": {"six": "char_1020_reed2", "five": "char_4147_mitm"},
+      "off": {"six": ["char_4056_titi"], "five": ["char_464_cement", "char_4173_nowell"]},
+      "image": {
+        "shop_six": "char_1020_reed2",
+        "off_six": "char_4056_titi",
+        "five": ["char_464_cement", "char_4147_mitm", "char_4173_nowell"]
+      },
+      "source": {"operators": "image", "shop_five": "assumed"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_43_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-12-29T11:00Z",
+      "end": "2027-01-12T10:59Z",
+      "shop": {"six": "char_188_helage", "five": "char_218_cuttle"},
+      "off": {"six": ["char_311_mudrok"], "five": ["char_195_glassb", "char_128_plosis"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_43_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-12-18T11:00Z",
+      "end": "2027-01-01T10:59Z",
+      "shop": {"six": "char_4064_mlynar", "five": "char_4109_baslin"},
+      "off": {"six": ["char_4138_narant"], "five": ["char_494_vendla", "char_4081_warmy"]},
+      "image": {
+        "shop_six": "char_4064_mlynar",
+        "off_six": "char_4138_narant",
+        "five": ["char_494_vendla", "char_4109_baslin", "char_4081_warmy"]
+      },
+      "source": {"operators": "image", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_42_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-12-15T11:00Z",
+      "end": "2026-12-29T10:59Z",
+      "shop": {"six": "char_180_amgoat", "five": "char_143_ghost"},
+      "off": {"six": ["char_112_siege"], "five": ["char_102_texas", "char_158_milu"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_42_0_9",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-12-04T11:00Z",
+      "end": "2026-12-18T10:59Z",
+      "shop": {"six": "char_4132_ascln", "five": "char_497_ctable"},
+      "off": {"six": ["char_1019_siege2"], "five": ["char_4155_talr", "char_4211_snhunt"]},
+      "image": {
+        "shop_six": "char_4132_ascln",
+        "off_six": "char_1019_siege2",
+        "five": ["char_4155_talr", "char_497_ctable", "char_4211_snhunt"]
+      },
+      "source": {"operators": "image", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_42_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-12-01T11:00Z",
+      "end": "2026-12-15T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_204_platnm"},
+      "off": {"six": ["char_437_mizuki"], "five": ["char_356_broca", "char_415_flint"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_42_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-11-20T11:00Z",
+      "end": "2026-12-04T10:59Z",
+      "shop": {"six": "char_4072_ironmn", "five": "char_4140_lasher"},
+      "off": {"six": ["char_4082_qiubai"], "five": ["char_4083_chimes", "char_4006_melnte"]},
+      "image": {
+        "shop_six": "char_4072_ironmn",
+        "off_six": "char_4082_qiubai",
+        "five": ["char_4083_chimes", "char_4140_lasher", "char_4006_melnte"]
+      },
+      "source": {"operators": "image", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_42_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-11-17T11:00Z",
+      "end": "2026-12-01T10:59Z",
+      "shop": {"six": "char_400_weedy", "five": "char_101_sora"},
+      "off": {"six": ["char_250_phatom"], "five": ["char_145_prove", "char_455_nothin"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_42_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-11-06T11:00Z",
+      "end": "2026-11-20T10:59Z",
+      "shop": {"six": "char_4055_bgsnow", "five": "char_488_buildr"},
+      "off": {"six": ["char_4098_vvana"], "five": ["char_4222_taraxa", "char_4014_lunacu"]},
+      "image": {
+        "shop_six": "char_4055_bgsnow",
+        "off_six": "char_4098_vvana",
+        "five": ["char_4222_taraxa", "char_488_buildr", "char_4014_lunacu"]
+      },
+      "source": {"operators": "image", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_42_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-11-03T11:00Z",
+      "end": "2026-11-17T10:59Z",
+      "shop": {"six": "char_479_sleach", "five": "char_106_franka"},
+      "off": {"six": ["char_416_zumama"], "five": ["char_436_whispr", "char_431_ashlok"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_42_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-10-23T11:00Z",
+      "end": "2026-11-06T10:59Z",
+      "shop": {"six": "char_4121_zuole", "five": "char_4015_spuria"},
+      "off": {"six": ["char_4087_ines"], "five": ["char_4032_provs", "char_4196_reckpr"]},
+      "image": {
+        "shop_six": "char_4121_zuole",
+        "off_six": "char_4087_ines",
+        "five": ["char_4032_provs", "char_4015_spuria", "char_4196_reckpr"]
+      },
+      "source": {"operators": "image", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_42_0_1",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2026-10-20T11:00Z",
+      "end": "2026-11-03T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_180_amgoat", "char_172_svrash", "char_197_poca", "char_400_weedy", "char_350_surtr",
+          "char_423_blemsh", "char_332_archet", "char_472_pasngr", "char_003_kalts", "char_206_gnosis",
+          "char_377_gdglow", "char_4048_doroth"
+        ],
+        "five": [
+          "char_115_headbr", "char_129_bluep", "char_166_skfire", "char_108_silent", "char_201_moeshd",
+          "char_158_milu", "char_164_nightm", "char_274_astesi", "char_279_excu", "char_367_swllow",
+          "char_306_leizi", "char_254_vodfox", "char_343_tknogi", "char_344_beewax", "char_218_cuttle",
+          "char_365_aprl", "char_338_iris", "char_478_kirara", "char_421_crow", "char_473_mberry",
+          "char_489_serum", "char_422_aurora", "char_476_blkngt", "char_492_quercu"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_41_0_9",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-10-09T11:00Z",
+      "end": "2026-10-23T10:59Z",
+      "shop": {"six": "char_4027_heyak", "five": "char_4079_haini"},
+      "off": {"six": ["char_4088_hodrer"], "five": ["char_4105_almond", "char_4164_tecno"]},
+      "image": {
+        "shop_six": "char_4027_heyak",
+        "off_six": "char_4088_hodrer",
+        "five": ["char_4105_almond", "char_4079_haini", "char_4164_tecno"]
+      },
+      "source": {"operators": "image", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_41_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-10-06T11:00Z",
+      "end": "2026-10-20T10:59Z",
+      "shop": {"six": "char_136_hsguma", "five": "char_363_toddi"},
+      "off": {"six": ["char_420_flamtl"], "five": ["char_242_otter", "char_241_panda"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_41_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-09-25T11:00Z",
+      "end": "2026-10-09T10:59Z",
+      "shop": {"six": "char_4080_lin", "five": "char_4071_peper"},
+      "off": {"six": ["char_1033_swire2"], "five": ["char_194_leto", "char_4109_baslin"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_41_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-09-22T11:00Z",
+      "end": "2026-10-06T10:59Z",
+      "shop": {"six": "char_134_ifrit", "five": "char_401_elysm"},
+      "off": {"six": ["char_430_fartth"], "five": ["char_421_crow", "char_473_mberry"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_41_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-09-11T11:00Z",
+      "end": "2026-09-25T10:59Z",
+      "shop": {"six": "char_4117_ray", "five": "char_4040_rockr"},
+      "off": {"six": ["char_1034_jesca2"], "five": ["char_4187_graceb", "char_4052_surfer"]},
+      "image": {
+        "shop_six": "char_4117_ray",
+        "off_six": "char_1034_jesca2",
+        "five": ["char_4187_graceb", "char_4040_rockr", "char_4052_surfer"]
+      },
+      "source": {"operators": "image", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_41_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-09-08T11:00Z",
+      "end": "2026-09-22T10:59Z",
+      "shop": {"six": "char_485_pallas", "five": "char_219_meteo"},
+      "off": {"six": ["char_206_gnosis"], "five": ["char_243_waaifu", "char_164_nightm"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_41_0_5",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-08-28T11:00Z",
+      "end": "2026-09-11T10:59Z",
+      "shop": {"six": "char_1032_excu2", "five": "char_494_vendla"},
+      "off": {"six": ["char_1040_blaze2"], "five": ["char_4173_nowell", "char_464_cement"]},
+      "image": {
+        "shop_six": "char_1032_excu2",
+        "off_six": "char_1040_blaze2",
+        "five": ["char_494_vendla", "char_4173_nowell", "char_464_cement"]
+      },
+      "source": {"operators": "image", "shop_five": "override"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_41_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-08-25T11:00Z",
+      "end": "2026-09-08T10:59Z",
+      "shop": {"six": "char_358_lisa", "five": "char_174_slbell"},
+      "off": {"six": ["char_222_bpipe"], "five": ["char_373_lionhd", "char_306_leizi"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_41_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-08-14T11:00Z",
+      "end": "2026-08-28T10:59Z",
+      "shop": {"six": "char_300_phenxi", "five": "char_1036_fang2"},
+      "off": {"six": ["char_322_lmlee"], "five": ["char_4203_kichi", "char_493_firwhl"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_40_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-08-11T11:00Z",
+      "end": "2026-08-25T10:59Z",
+      "shop": {"six": "char_225_haak", "five": "char_166_skfire"},
+      "off": {"six": ["char_472_pasngr"], "five": ["char_107_liskam", "char_379_sesa"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_40_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-07-31T11:00Z",
+      "end": "2026-08-14T10:59Z",
+      "shop": {"six": "char_4116_blkkgt", "five": "char_4006_melnte"},
+      "off": {"six": ["char_4039_horn"], "five": ["char_476_blkngt", "char_4083_chimes"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_40_0_3",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2026-07-28T11:00Z",
+      "end": "2026-08-11T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_112_siege", "char_291_aglina", "char_147_shining", "char_010_chen", "char_248_mgllan",
+          "char_213_mostma", "char_222_bpipe", "char_358_lisa", "char_311_mudrok", "char_264_f12yin",
+          "char_437_mizuki", "char_430_fartth"
+        ],
+        "five": [
+          "char_128_plosis", "char_102_texas", "char_140_whitew", "char_143_ghost", "char_204_platnm",
+          "char_242_otter", "char_171_bldsk", "char_173_slchan", "char_195_glassb", "char_326_glacus",
+          "char_243_waaifu", "char_356_broca", "char_373_lionhd", "char_294_ayer", "char_378_asbest",
+          "char_349_chiave", "char_401_elysm", "char_415_flint", "char_346_aosta", "char_214_kafka",
+          "char_455_nothin", "char_363_toddi", "char_475_akafyu", "char_431_ashlok"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_40_0_5",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-07-17T11:00Z",
+      "end": "2026-07-31T10:59Z",
+      "shop": {"six": "char_4082_qiubai", "five": "char_446_aroma"},
+      "off": {"six": ["char_4065_judge"], "five": ["char_4140_lasher", "char_4079_haini"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_40_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-07-14T11:00Z",
+      "end": "2026-07-28T10:59Z",
+      "shop": {"six": "char_179_cgbird", "five": "char_338_iris"},
+      "off": {"six": ["char_332_archet"], "five": ["char_367_swllow", "char_215_mantic"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_40_0_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-07-03T11:00Z",
+      "end": "2026-07-17T10:59Z",
+      "shop": {"six": "char_4087_ines", "five": "char_433_windft"},
+      "off": {"six": ["char_2012_typhon"], "five": ["char_1024_hbisc2", "char_487_bobb"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "ATTAIN_EN_40_0_2",
+      "pool": "standard",
+      "type": "recall",
+      "start": "2026-07-03T07:00Z",
+      "end": "2026-07-17T10:59Z",
+      "shop": null,
+      "guarantee": [
+        "char_322_lmlee", "char_377_gdglow", "char_300_phenxi", "char_4039_horn", "char_4009_irene",
+        "char_4046_ebnhlz", "char_4048_doroth", "char_4055_bgsnow", "char_4064_mlynar", "char_4072_ironmn",
+        "char_4065_judge", "char_1020_reed2", "char_4080_lin", "char_4082_qiubai", "char_4087_ines",
+        "char_4027_heyak", "char_1032_excu2", "char_1033_swire2", "char_2012_typhon", "char_1034_jesca2",
+        "char_4088_hodrer", "char_4098_vvana", "char_4116_blkkgt", "char_4117_ray", "char_4121_zuole",
+        "char_4132_ascln", "char_4133_logos", "char_4145_ulpia", "char_4138_narant", "char_4146_nymph",
+        "char_1019_siege2", "char_4026_vulpis", "char_1039_thorn2"
+      ],
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "CLASSIC_ATTAIN_EN_40_0_1",
+      "pool": "kernel",
+      "type": "recall",
+      "start": "2026-06-30T11:00Z",
+      "end": "2026-07-14T10:59Z",
+      "shop": null,
+      "guarantee": [
+        "char_103_angel", "char_112_siege", "char_134_ifrit", "char_180_amgoat", "char_291_aglina",
+        "char_147_shining", "char_179_cgbird", "char_136_hsguma", "char_202_demkni", "char_172_svrash",
+        "char_263_skadi", "char_010_chen", "char_340_shwaz", "char_188_helage", "char_248_mgllan",
+        "char_213_mostma", "char_017_huang", "char_225_haak", "char_2013_cerber", "char_222_bpipe",
+        "char_250_phatom", "char_197_poca", "char_358_lisa", "char_400_weedy", "char_293_thorns",
+        "char_416_zumama", "char_350_surtr", "char_423_blemsh", "char_311_mudrok", "char_264_f12yin",
+        "char_332_archet", "char_362_saga", "char_472_pasngr", "char_003_kalts", "char_426_billro",
+        "char_485_pallas", "char_437_mizuki", "char_479_sleach", "char_430_fartth", "char_420_flamtl",
+        "char_206_gnosis"
+      ],
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_39_0_9",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-06-19T11:00Z",
+      "end": "2026-07-03T10:59Z",
+      "shop": {"six": "char_4098_vvana", "five": "char_1027_greyy2"},
+      "off": {"six": ["char_377_gdglow"], "five": ["char_488_buildr", "char_4196_reckpr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_39_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-06-16T11:00Z",
+      "end": "2026-06-30T10:59Z",
+      "shop": {"six": "char_423_blemsh", "five": "char_201_moeshd"},
+      "off": {"six": ["char_003_kalts"], "five": ["char_489_serum", "char_218_cuttle"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_39_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-06-05T11:00Z",
+      "end": "2026-06-19T10:59Z",
+      "shop": {"six": "char_4046_ebnhlz", "five": "char_4016_kazema"},
+      "off": {"six": ["char_4064_mlynar"], "five": ["char_4105_almond", "char_194_leto"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_39_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-06-02T11:00Z",
+      "end": "2026-06-16T10:59Z",
+      "shop": {"six": "char_263_skadi", "five": "char_214_kafka"},
+      "off": {"six": ["char_202_demkni"], "five": ["char_226_hmau", "char_140_whitew"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_39_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-05-22T11:00Z",
+      "end": "2026-06-05T10:59Z",
+      "shop": {"six": "char_4009_irene", "five": "char_4122_grabds"},
+      "off": {"six": ["char_4146_nymph"], "five": ["char_4032_provs", "char_4191_tippi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_39_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-05-19T11:00Z",
+      "end": "2026-06-02T10:59Z",
+      "shop": {"six": "char_010_chen", "five": "char_346_aosta"},
+      "off": {"six": ["char_248_mgllan"], "five": ["char_344_beewax", "char_422_aurora"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_39_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-05-08T11:00Z",
+      "end": "2026-05-22T10:59Z",
+      "shop": {"six": "char_4088_hodrer", "five": "char_464_cement"},
+      "off": {"six": ["char_1043_leizi2"], "five": ["char_297_hamoni", "char_497_ctable"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_39_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-05-05T11:00Z",
+      "end": "2026-05-19T10:59Z",
+      "shop": {"six": "char_293_thorns", "five": "char_378_asbest"},
+      "off": {"six": ["char_197_poca"], "five": ["char_478_kirara", "char_343_tknogi"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_39_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-04-24T11:00Z",
+      "end": "2026-05-08T10:59Z",
+      "shop": {"six": "char_1020_reed2", "five": "char_4081_warmy"},
+      "off": {"six": ["char_4048_doroth"], "five": ["char_494_vendla", "char_4203_kichi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_39_0_1",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2026-04-21T11:00Z",
+      "end": "2026-05-05T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_103_angel", "char_202_demkni", "char_017_huang", "char_416_zumama", "char_311_mudrok",
+          "char_264_f12yin", "char_332_archet", "char_362_saga", "char_472_pasngr", "char_426_billro",
+          "char_485_pallas", "char_420_flamtl"
+        ],
+        "five": [
+          "char_219_meteo", "char_166_skfire", "char_242_otter", "char_171_bldsk", "char_107_liskam",
+          "char_201_moeshd", "char_173_slchan", "char_174_slbell", "char_101_sora", "char_215_mantic",
+          "char_164_nightm", "char_279_excu", "char_243_waaifu", "char_261_sddrag", "char_367_swllow",
+          "char_306_leizi", "char_379_sesa", "char_373_lionhd", "char_349_chiave", "char_401_elysm",
+          "char_338_iris", "char_363_toddi", "char_421_crow", "char_473_mberry"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_38_0_10",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-04-10T11:00Z",
+      "end": "2026-04-24T10:59Z",
+      "shop": {"six": "char_322_lmlee", "five": "char_4083_chimes"},
+      "off": {"six": ["char_4080_lin"], "five": ["char_476_blkngt", "char_4178_alanna"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_38_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-04-07T11:00Z",
+      "end": "2026-04-21T10:59Z",
+      "shop": {"six": "char_350_surtr", "five": "char_308_swire"},
+      "off": {"six": ["char_188_helage"], "five": ["char_326_glacus", "char_115_headbr"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_38_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-03-27T11:00Z",
+      "end": "2026-04-10T10:59Z",
+      "shop": {"six": "char_1034_jesca2", "five": "char_492_quercu"},
+      "off": {"six": ["char_4055_bgsnow"], "five": ["char_4006_melnte", "char_4196_reckpr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_38_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-03-24T11:00Z",
+      "end": "2026-04-07T10:59Z",
+      "shop": {"six": "char_264_f12yin", "five": "char_365_aprl"},
+      "off": {"six": ["char_103_angel"], "five": ["char_148_nearl", "char_274_astesi"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_38_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-03-13T11:00Z",
+      "end": "2026-03-27T10:59Z",
+      "shop": {"six": "char_4039_horn", "five": "char_194_leto"},
+      "off": {"six": ["char_1032_excu2"], "five": ["char_4079_haini", "char_4140_lasher"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_38_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-03-10T11:00Z",
+      "end": "2026-03-24T10:59Z",
+      "shop": {"six": "char_340_shwaz", "five": "char_279_excu"},
+      "off": {"six": ["char_180_amgoat"], "five": ["char_349_chiave", "char_144_red"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_38_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-02-27T11:00Z",
+      "end": "2026-03-13T10:59Z",
+      "shop": {"six": "char_4065_judge", "five": "char_297_hamoni"},
+      "off": {"six": ["char_300_phenxi"], "five": ["char_497_ctable", "char_4015_spuria"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_38_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-02-24T11:00Z",
+      "end": "2026-03-10T10:59Z",
+      "shop": {"six": "char_2013_cerber", "five": "char_261_sddrag"},
+      "off": {"six": ["char_400_weedy"], "five": ["char_106_franka", "char_101_sora"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_38_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-02-13T11:00Z",
+      "end": "2026-02-27T10:59Z",
+      "shop": {"six": "char_2012_typhon", "five": "char_4109_baslin"},
+      "off": {"six": ["char_4098_vvana"], "five": ["char_4173_nowell", "char_4016_kazema"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_37_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-02-10T11:00Z",
+      "end": "2026-02-24T10:59Z",
+      "shop": {"six": "char_213_mostma", "five": "char_171_bldsk"},
+      "off": {"six": ["char_291_aglina"], "five": ["char_129_bluep", "char_254_vodfox"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_37_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-01-30T11:00Z",
+      "end": "2026-02-13T10:59Z",
+      "shop": {"six": "char_377_gdglow", "five": "char_493_firwhl"},
+      "off": {"six": ["char_4026_vulpis"], "five": ["char_4164_tecno", "char_4052_surfer"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_37_0_4",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2026-01-27T11:00Z",
+      "end": "2026-02-10T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_340_shwaz", "char_188_helage", "char_2013_cerber", "char_250_phatom", "char_197_poca",
+          "char_400_weedy", "char_350_surtr", "char_423_blemsh", "char_003_kalts", "char_479_sleach",
+          "char_420_flamtl", "char_206_gnosis"
+        ],
+        "five": [
+          "char_115_headbr", "char_106_franka", "char_129_bluep", "char_219_meteo", "char_166_skfire",
+          "char_108_silent", "char_148_nearl", "char_107_liskam", "char_145_prove", "char_158_milu",
+          "char_174_slbell", "char_241_panda", "char_308_swire", "char_274_astesi", "char_367_swllow",
+          "char_226_hmau", "char_379_sesa", "char_343_tknogi", "char_344_beewax", "char_218_cuttle",
+          "char_365_aprl", "char_436_whispr", "char_478_kirara", "char_489_serum"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_37_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-01-16T11:00Z",
+      "end": "2026-01-30T10:59Z",
+      "shop": {"six": "char_1033_swire2", "five": "char_476_blkngt"},
+      "off": {"six": ["char_4046_ebnhlz"], "five": ["char_464_cement", "char_4006_melnte"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_37_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2026-01-13T11:00Z",
+      "end": "2026-01-27T10:59Z",
+      "shop": {"six": "char_147_shining", "five": "char_294_ayer"},
+      "off": {"six": ["char_136_hsguma"], "five": ["char_143_ghost", "char_204_platnm"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_37_0_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2026-01-02T11:00Z",
+      "end": "2026-01-16T10:59Z",
+      "shop": {"six": "char_4064_mlynar", "five": "char_341_sntlla"},
+      "off": {"six": ["char_4121_zuole"], "five": ["char_1027_greyy2", "char_488_buildr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_37_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-12-30T11:00Z",
+      "end": "2026-01-13T10:59Z",
+      "shop": {"six": "char_172_svrash", "five": "char_108_silent"},
+      "off": {"six": ["char_358_lisa"], "five": ["char_173_slchan", "char_128_plosis"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_37_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-12-19T11:00Z",
+      "end": "2026-01-02T10:59Z",
+      "shop": {"six": "char_4072_ironmn", "five": "char_4014_lunacu"},
+      "off": {"six": ["char_1040_blaze2"], "five": ["char_4171_wulfen", "char_4122_grabds"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_37_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-12-16T11:00Z",
+      "end": "2025-12-30T10:59Z",
+      "shop": {"six": "char_426_billro", "five": "char_102_texas"},
+      "off": {"six": ["char_485_pallas"], "five": ["char_158_milu", "char_195_glassb"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_36_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-12-05T11:00Z",
+      "end": "2025-12-19T10:59Z",
+      "shop": {"six": "char_4048_doroth", "five": "char_4105_almond"},
+      "off": {"six": ["char_4009_irene"], "five": ["char_493_firwhl", "char_4016_kazema"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_36_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-12-02T11:00Z",
+      "end": "2025-12-16T10:59Z",
+      "shop": {"six": "char_017_huang", "five": "char_415_flint"},
+      "off": {"six": ["char_134_ifrit"], "five": ["char_356_broca", "char_201_moeshd"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_36_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-11-21T11:00Z",
+      "end": "2025-12-05T10:59Z",
+      "shop": {"six": "char_1032_excu2", "five": "char_4032_provs"},
+      "off": {"six": ["char_4080_lin"], "five": ["char_1036_fang2", "char_487_bobb"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_36_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-11-18T11:00Z",
+      "end": "2025-12-02T10:59Z",
+      "shop": {"six": "char_362_saga", "five": "char_145_prove"},
+      "off": {"six": ["char_225_haak"], "five": ["char_475_akafyu", "char_455_nothin"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_36_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-11-07T11:00Z",
+      "end": "2025-11-21T10:59Z",
+      "shop": {"six": "char_4055_bgsnow", "five": "char_497_ctable"},
+      "off": {"six": ["char_1034_jesca2"], "five": ["char_4147_mitm", "char_431_ashlok"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_36_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-11-04T11:00Z",
+      "end": "2025-11-18T10:59Z",
+      "shop": {"six": "char_311_mudrok", "five": "char_241_panda"},
+      "off": {"six": ["char_293_thorns"], "five": ["char_436_whispr", "char_218_cuttle"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_36_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-10-24T11:00Z",
+      "end": "2025-11-07T10:59Z",
+      "shop": {"six": "char_300_phenxi", "five": "char_494_vendla"},
+      "off": {"six": ["char_322_lmlee"], "five": ["char_4164_tecno", "char_4052_surfer"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_36_0_1",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2025-10-21T11:00Z",
+      "end": "2025-11-04T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_134_ifrit", "char_291_aglina", "char_179_cgbird", "char_202_demkni", "char_263_skadi",
+          "char_010_chen", "char_213_mostma", "char_2013_cerber", "char_222_bpipe", "char_350_surtr",
+          "char_332_archet", "char_472_pasngr"
+        ],
+        "five": [
+          "char_128_plosis", "char_102_texas", "char_204_platnm", "char_242_otter", "char_144_red",
+          "char_201_moeshd", "char_195_glassb", "char_326_glacus", "char_243_waaifu", "char_261_sddrag",
+          "char_356_broca", "char_306_leizi", "char_254_vodfox", "char_373_lionhd", "char_378_asbest",
+          "char_349_chiave", "char_401_elysm", "char_415_flint", "char_346_aosta", "char_214_kafka",
+          "char_338_iris", "char_455_nothin", "char_363_toddi", "char_475_akafyu"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_35_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-10-10T11:00Z",
+      "end": "2025-10-24T10:59Z",
+      "shop": {"six": "char_4087_ines", "five": "char_4071_peper"},
+      "off": {"six": ["char_4065_judge"], "five": ["char_433_windft", "char_489_serum"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_35_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-10-07T11:00Z",
+      "end": "2025-10-21T10:59Z",
+      "shop": {"six": "char_112_siege", "five": "char_226_hmau"},
+      "off": {"six": ["char_179_cgbird"], "five": ["char_140_whitew", "char_363_toddi"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_35_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-09-26T11:00Z",
+      "end": "2025-10-10T10:59Z",
+      "shop": {"six": "char_437_mizuki", "five": "char_422_aurora"},
+      "off": {"six": ["char_377_gdglow"], "five": ["char_4006_melnte", "char_297_hamoni"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_35_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-09-23T11:00Z",
+      "end": "2025-10-07T10:59Z",
+      "shop": {"six": "char_250_phatom", "five": "char_242_otter"},
+      "off": {"six": ["char_172_svrash"], "five": ["char_365_aprl", "char_214_kafka"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_35_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-09-12T11:00Z",
+      "end": "2025-09-26T10:59Z",
+      "shop": {"six": "char_4027_heyak", "five": "char_488_buildr"},
+      "off": {"six": ["char_4064_mlynar"], "five": ["char_1027_greyy2", "char_194_leto"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_DOUBLE_EN_35_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-09-09T11:00Z",
+      "end": "2025-09-23T10:59Z",
+      "shop": {"six": "char_416_zumama", "five": "char_344_beewax"},
+      "off": {"six": ["char_423_blemsh"], "five": ["char_279_excu", "char_261_sddrag"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "DOUBLE_EN_35_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-08-29T11:00Z",
+      "end": "2025-09-12T10:59Z",
+      "shop": {"six": "char_206_gnosis", "five": "char_4040_rockr"},
+      "off": {"six": ["char_479_sleach"], "five": ["char_431_ashlok", "char_421_crow"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_34_0_6",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-08-26T11:00Z",
+      "end": "2025-09-09T10:59Z",
+      "shop": {"six": "char_222_bpipe", "five": "char_343_tknogi"},
+      "off": {"six": ["char_263_skadi"], "five": ["char_174_slbell", "char_478_kirara"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_34_0_12",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-08-15T11:00Z",
+      "end": "2025-08-29T10:59Z",
+      "shop": {"six": "char_4046_ebnhlz", "five": "char_1024_hbisc2"},
+      "off": {"six": ["char_420_flamtl"], "five": ["char_4032_provs", "char_4155_talr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_34_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-08-12T11:00Z",
+      "end": "2025-08-26T10:59Z",
+      "shop": {"six": "char_003_kalts", "five": "char_243_waaifu"},
+      "off": {"six": ["char_350_surtr"], "five": ["char_164_nightm", "char_219_meteo"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_34_0_9",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-08-01T11:00Z",
+      "end": "2025-08-15T10:59Z",
+      "shop": {"six": "char_4082_qiubai", "five": "char_4015_spuria"},
+      "off": {"six": ["char_430_fartth"], "five": ["char_4083_chimes", "char_446_aroma"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_34_0_4",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2025-07-29T11:00Z",
+      "end": "2025-08-12T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_103_angel", "char_112_siege", "char_180_amgoat", "char_172_svrash", "char_248_mgllan",
+          "char_017_huang", "char_225_haak", "char_358_lisa", "char_400_weedy", "char_293_thorns",
+          "char_264_f12yin", "char_362_saga"
+        ],
+        "five": [
+          "char_128_plosis", "char_115_headbr", "char_140_whitew", "char_204_platnm", "char_166_skfire",
+          "char_108_silent", "char_171_bldsk", "char_148_nearl", "char_107_liskam", "char_158_milu",
+          "char_173_slchan", "char_101_sora", "char_215_mantic", "char_164_nightm", "char_308_swire",
+          "char_274_astesi", "char_367_swllow", "char_379_sesa", "char_294_ayer", "char_343_tknogi",
+          "char_344_beewax", "char_401_elysm", "char_365_aprl", "char_436_whispr"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_34_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-07-18T11:00Z",
+      "end": "2025-08-01T10:59Z",
+      "shop": {"six": "char_4009_irene", "five": "char_433_windft"},
+      "off": {"six": ["char_1033_swire2"], "five": ["char_492_quercu", "char_4105_almond"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_34_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-07-15T11:00Z",
+      "end": "2025-07-29T10:59Z",
+      "shop": {"six": "char_472_pasngr", "five": "char_306_leizi"},
+      "off": {"six": ["char_010_chen"], "five": ["char_308_swire", "char_378_asbest"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_34_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-07-04T11:00Z",
+      "end": "2025-07-18T10:59Z",
+      "shop": {"six": "char_4080_lin", "five": "char_4006_melnte"},
+      "off": {"six": ["char_4027_heyak"], "five": ["char_489_serum", "char_4109_baslin"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_ATTAIN_EN_34_0_2",
+      "pool": "kernel",
+      "type": "recall",
+      "start": "2025-07-01T11:00Z",
+      "end": "2025-07-15T10:59Z",
+      "shop": null,
+      "guarantee": [
+        "char_103_angel", "char_112_siege", "char_134_ifrit", "char_180_amgoat", "char_291_aglina",
+        "char_147_shining", "char_179_cgbird", "char_136_hsguma", "char_202_demkni", "char_172_svrash",
+        "char_263_skadi", "char_010_chen", "char_340_shwaz", "char_188_helage", "char_248_mgllan",
+        "char_213_mostma", "char_017_huang", "char_225_haak", "char_2013_cerber", "char_222_bpipe",
+        "char_250_phatom", "char_197_poca", "char_358_lisa", "char_400_weedy", "char_293_thorns",
+        "char_416_zumama", "char_350_surtr", "char_423_blemsh", "char_311_mudrok", "char_264_f12yin",
+        "char_332_archet", "char_362_saga", "char_472_pasngr", "char_003_kalts", "char_426_billro",
+        "char_485_pallas"
+      ],
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "ATTAIN_EN_34_0_5",
+      "pool": "standard",
+      "type": "recall",
+      "start": "2025-07-01T07:00Z",
+      "end": "2025-07-15T10:59Z",
+      "shop": null,
+      "guarantee": [
+        "char_437_mizuki", "char_479_sleach", "char_430_fartth", "char_420_flamtl", "char_206_gnosis",
+        "char_322_lmlee", "char_377_gdglow", "char_300_phenxi", "char_4039_horn", "char_4009_irene",
+        "char_4046_ebnhlz", "char_4048_doroth", "char_4055_bgsnow", "char_4064_mlynar", "char_4072_ironmn",
+        "char_4065_judge", "char_1020_reed2", "char_4080_lin", "char_4082_qiubai", "char_4087_ines",
+        "char_4027_heyak", "char_1032_excu2", "char_1033_swire2", "char_2012_typhon", "char_1034_jesca2",
+        "char_4088_hodrer", "char_4098_vvana", "char_4116_blkkgt"
+      ],
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_34_0_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-06-20T11:00Z",
+      "end": "2025-07-04T10:59Z",
+      "shop": {"six": "char_1020_reed2", "five": "char_1027_greyy2"},
+      "off": {"six": ["char_1034_jesca2"], "five": ["char_4071_peper", "char_4081_warmy"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_34_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-06-17T11:00Z",
+      "end": "2025-07-01T10:59Z",
+      "shop": {"six": "char_332_archet", "five": "char_373_lionhd"},
+      "off": {"six": ["char_264_f12yin"], "five": ["char_346_aosta", "char_401_elysm"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_34_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-06-06T11:00Z",
+      "end": "2025-06-20T10:59Z",
+      "shop": {"six": "char_322_lmlee", "five": "char_4016_kazema"},
+      "off": {"six": ["char_4117_ray"], "five": ["char_494_vendla", "char_297_hamoni"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_33_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-06-03T11:00Z",
+      "end": "2025-06-17T10:59Z",
+      "shop": {"six": "char_202_demkni", "five": "char_379_sesa"},
+      "off": {"six": ["char_213_mostma"], "five": ["char_107_liskam", "char_338_iris"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_33_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-05-23T11:00Z",
+      "end": "2025-06-06T10:59Z",
+      "shop": {"six": "char_4039_horn", "five": "char_464_cement"},
+      "off": {"six": ["char_4138_narant"], "five": ["char_194_leto", "char_1036_fang2"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_33_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-05-20T11:00Z",
+      "end": "2025-06-03T10:59Z",
+      "shop": {"six": "char_248_mgllan", "five": "char_215_mantic"},
+      "off": {"six": ["char_340_shwaz"], "five": ["char_294_ayer", "char_108_silent"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_33_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-05-09T11:00Z",
+      "end": "2025-05-23T10:59Z",
+      "shop": {"six": "char_300_phenxi", "five": "char_421_crow"},
+      "off": {"six": ["char_4121_zuole"], "five": ["char_4014_lunacu", "char_4040_rockr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_33_0_2",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2025-05-06T11:00Z",
+      "end": "2025-05-20T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_180_amgoat", "char_291_aglina", "char_136_hsguma", "char_202_demkni", "char_263_skadi",
+          "char_188_helage", "char_213_mostma", "char_2013_cerber", "char_416_zumama", "char_423_blemsh",
+          "char_472_pasngr", "char_003_kalts"
+        ],
+        "five": [
+          "char_102_texas", "char_106_franka", "char_143_ghost", "char_129_bluep", "char_242_otter",
+          "char_144_red", "char_201_moeshd", "char_145_prove", "char_195_glassb", "char_241_panda",
+          "char_164_nightm", "char_326_glacus", "char_243_waaifu", "char_261_sddrag", "char_356_broca",
+          "char_226_hmau", "char_306_leizi", "char_254_vodfox", "char_373_lionhd", "char_378_asbest",
+          "char_349_chiave", "char_218_cuttle", "char_415_flint", "char_455_nothin"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_33_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-04-25T11:00Z",
+      "end": "2025-05-09T10:59Z",
+      "shop": {"six": "char_4065_judge", "five": "char_4083_chimes"},
+      "off": {"six": ["char_437_mizuki"], "five": ["char_488_buildr", "char_1027_greyy2"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_33_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-04-22T11:00Z",
+      "end": "2025-05-06T10:59Z",
+      "shop": {"six": "char_197_poca", "five": "char_367_swllow"},
+      "off": {"six": ["char_2013_cerber"], "five": ["char_166_skfire", "char_344_beewax"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_33_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-04-11T11:00Z",
+      "end": "2025-04-25T10:59Z",
+      "shop": {"six": "char_377_gdglow", "five": "char_492_quercu"},
+      "off": {"six": ["char_4080_lin"], "five": ["char_4140_lasher", "char_473_mberry"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_32_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-04-08T11:00Z",
+      "end": "2025-04-22T10:59Z",
+      "shop": {"six": "char_188_helage", "five": "char_326_glacus"},
+      "off": {"six": ["char_250_phatom"], "five": ["char_115_headbr", "char_241_panda"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_32_0_9",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-03-28T11:00Z",
+      "end": "2025-04-11T10:59Z",
+      "shop": {"six": "char_4072_ironmn", "five": "char_493_firwhl"},
+      "off": {"six": ["char_206_gnosis"], "five": ["char_4016_kazema", "char_1024_hbisc2"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_32_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-03-25T11:00Z",
+      "end": "2025-04-08T10:59Z",
+      "shop": {"six": "char_180_amgoat", "five": "char_274_astesi"},
+      "off": {"six": ["char_147_shining"], "five": ["char_226_hmau", "char_148_nearl"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_32_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-03-14T11:00Z",
+      "end": "2025-03-28T10:59Z",
+      "shop": {"six": "char_420_flamtl", "five": "char_476_blkngt"},
+      "off": {"six": ["char_4009_irene"], "five": ["char_4122_grabds", "char_433_windft"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_32_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-03-11T11:00Z",
+      "end": "2025-03-25T10:59Z",
+      "shop": {"six": "char_103_angel", "five": "char_349_chiave"},
+      "off": {"six": ["char_416_zumama"], "five": ["char_144_red", "char_242_otter"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_32_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-02-28T11:00Z",
+      "end": "2025-03-14T10:59Z",
+      "shop": {"six": "char_4064_mlynar", "five": "char_297_hamoni"},
+      "off": {"six": ["char_1020_reed2"], "five": ["char_4081_warmy", "char_422_aurora"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_32_0_2",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2025-02-25T11:00Z",
+      "end": "2025-03-11T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_147_shining", "char_179_cgbird", "char_136_hsguma", "char_202_demkni", "char_017_huang",
+          "char_225_haak", "char_222_bpipe", "char_358_lisa", "char_400_weedy", "char_293_thorns",
+          "char_423_blemsh", "char_485_pallas"
+        ],
+        "five": [
+          "char_128_plosis", "char_115_headbr", "char_140_whitew", "char_219_meteo", "char_171_bldsk",
+          "char_148_nearl", "char_144_red", "char_158_milu", "char_173_slchan", "char_174_slbell",
+          "char_101_sora", "char_215_mantic", "char_241_panda", "char_274_astesi", "char_279_excu",
+          "char_243_waaifu", "char_261_sddrag", "char_367_swllow", "char_379_sesa", "char_254_vodfox",
+          "char_346_aosta", "char_214_kafka", "char_363_toddi", "char_475_akafyu"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_32_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-02-14T11:00Z",
+      "end": "2025-02-28T10:59Z",
+      "shop": {"six": "char_430_fartth", "five": "char_431_ashlok"},
+      "off": {"six": ["char_1033_swire2"], "five": ["char_421_crow", "char_446_aroma"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_32_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-02-11T11:00Z",
+      "end": "2025-02-25T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_254_vodfox"},
+      "off": {"six": ["char_426_billro"], "five": ["char_129_bluep", "char_415_flint"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_31_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-01-31T11:00Z",
+      "end": "2025-02-14T10:59Z",
+      "shop": {"six": "char_4048_doroth", "five": "char_4014_lunacu"},
+      "off": {"six": ["char_4027_heyak"], "five": ["char_493_firwhl", "char_488_buildr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_31_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-01-28T11:00Z",
+      "end": "2025-02-11T10:59Z",
+      "shop": {"six": "char_400_weedy", "five": "char_164_nightm"},
+      "off": {"six": ["char_362_saga"], "five": ["char_204_platnm", "char_243_waaifu"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_31_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-01-17T11:00Z",
+      "end": "2025-01-31T10:59Z",
+      "shop": {"six": "char_479_sleach", "five": "char_473_mberry"},
+      "off": {"six": ["char_2012_typhon"], "five": ["char_341_sntlla", "char_4016_kazema"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_31_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2025-01-14T11:00Z",
+      "end": "2025-01-28T10:59Z",
+      "shop": {"six": "char_358_lisa", "five": "char_128_plosis"},
+      "off": {"six": ["char_222_bpipe"], "five": ["char_143_ghost", "char_102_texas"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_31_0_5",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2025-01-03T11:00Z",
+      "end": "2025-01-17T10:59Z",
+      "shop": {"six": "char_4055_bgsnow", "five": "char_4071_peper"},
+      "off": {"six": ["char_4117_ray"], "five": ["char_4083_chimes", "char_1024_hbisc2"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_31_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-12-31T11:00Z",
+      "end": "2025-01-14T10:59Z",
+      "shop": {"six": "char_136_hsguma", "five": "char_173_slchan"},
+      "off": {"six": ["char_017_huang"], "five": ["char_106_franka", "char_101_sora"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_31_0_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-12-20T11:00Z",
+      "end": "2025-01-03T10:59Z",
+      "shop": {"six": "char_322_lmlee", "five": "char_489_serum"},
+      "off": {"six": ["char_377_gdglow"], "five": ["char_492_quercu", "char_4109_baslin"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_31_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-12-17T11:00Z",
+      "end": "2024-12-31T10:59Z",
+      "shop": {"six": "char_485_pallas", "five": "char_195_glassb"},
+      "off": {"six": ["char_311_mudrok"], "five": ["char_171_bldsk", "char_145_prove"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_31_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-12-06T11:00Z",
+      "end": "2024-12-20T10:59Z",
+      "shop": {"six": "char_437_mizuki", "five": "char_4032_provs"},
+      "off": {"six": ["char_4065_judge"], "five": ["char_4006_melnte", "char_433_windft"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_30_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-12-03T11:00Z",
+      "end": "2024-12-17T10:59Z",
+      "shop": {"six": "char_134_ifrit", "five": "char_158_milu"},
+      "off": {"six": ["char_112_siege"], "five": ["char_343_tknogi", "char_201_moeshd"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_30_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-11-22T11:00Z",
+      "end": "2024-12-06T10:59Z",
+      "shop": {"six": "char_4046_ebnhlz", "five": "char_422_aurora"},
+      "off": {"six": ["char_4098_vvana"], "five": ["char_4014_lunacu", "char_297_hamoni"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_30_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-11-19T11:00Z",
+      "end": "2024-12-03T10:59Z",
+      "shop": {"six": "char_225_haak", "five": "char_356_broca"},
+      "off": {"six": ["char_188_helage"], "five": ["char_306_leizi", "char_373_lionhd"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_30_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-11-08T11:00Z",
+      "end": "2024-11-22T10:59Z",
+      "shop": {"six": "char_206_gnosis", "five": "char_1027_greyy2"},
+      "off": {"six": ["char_4116_blkkgt"], "five": ["char_473_mberry", "char_431_ashlok"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_30_0_2",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2024-11-05T11:00Z",
+      "end": "2024-11-19T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_112_siege", "char_291_aglina", "char_172_svrash", "char_263_skadi", "char_010_chen",
+          "char_340_shwaz", "char_188_helage", "char_248_mgllan", "char_213_mostma", "char_2013_cerber",
+          "char_250_phatom", "char_197_poca"
+        ],
+        "five": [
+          "char_102_texas", "char_106_franka", "char_143_ghost", "char_129_bluep", "char_204_platnm",
+          "char_166_skfire", "char_242_otter", "char_108_silent", "char_107_liskam", "char_201_moeshd",
+          "char_145_prove", "char_195_glassb", "char_164_nightm", "char_308_swire", "char_326_glacus",
+          "char_356_broca", "char_226_hmau", "char_306_leizi", "char_373_lionhd", "char_294_ayer",
+          "char_378_asbest", "char_343_tknogi", "char_349_chiave", "char_344_beewax"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_30_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-10-25T11:00Z",
+      "end": "2024-11-08T10:59Z",
+      "shop": {"six": "char_4009_irene", "five": "char_436_whispr"},
+      "off": {"six": ["char_293_thorns"], "five": ["char_363_toddi", "char_4105_almond"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_30_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-10-22T11:00Z",
+      "end": "2024-11-05T10:59Z",
+      "shop": {"six": "char_179_cgbird", "five": "char_140_whitew"},
+      "off": {"six": ["char_172_svrash"], "five": ["char_379_sesa", "char_367_swllow"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_30_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-10-11T11:00Z",
+      "end": "2024-10-25T10:59Z",
+      "shop": {"six": "char_423_blemsh", "five": "char_497_ctable"},
+      "off": {"six": ["char_420_flamtl"], "five": ["char_214_kafka", "char_194_leto"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_29_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-10-08T11:00Z",
+      "end": "2024-10-22T10:59Z",
+      "shop": {"six": "char_263_skadi", "five": "char_174_slbell"},
+      "off": {"six": ["char_248_mgllan"], "five": ["char_261_sddrag", "char_279_excu"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_29_0_10",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-09-27T11:00Z",
+      "end": "2024-10-11T10:59Z",
+      "shop": {"six": "char_4039_horn", "five": "char_478_kirara"},
+      "off": {"six": ["char_479_sleach"], "five": ["char_422_aurora", "char_341_sntlla"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_29_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-09-24T11:00Z",
+      "end": "2024-10-08T10:59Z",
+      "shop": {"six": "char_010_chen", "five": "char_219_meteo"},
+      "off": {"six": ["char_202_demkni"], "five": ["char_308_swire", "char_378_asbest"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_29_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-09-13T11:00Z",
+      "end": "2024-09-27T10:59Z",
+      "shop": {"six": "char_350_surtr", "five": "char_401_elysm"},
+      "off": {"six": ["char_2012_typhon"], "five": ["char_338_iris", "char_346_aosta"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_29_0_3",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2024-09-10T11:00Z",
+      "end": "2024-09-24T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_103_angel", "char_134_ifrit", "char_180_amgoat", "char_147_shining", "char_179_cgbird",
+          "char_136_hsguma", "char_172_svrash", "char_263_skadi", "char_017_huang", "char_2013_cerber",
+          "char_222_bpipe", "char_358_lisa"
+        ],
+        "five": [
+          "char_128_plosis", "char_115_headbr", "char_102_texas", "char_140_whitew", "char_143_ghost",
+          "char_129_bluep", "char_204_platnm", "char_219_meteo", "char_166_skfire", "char_171_bldsk",
+          "char_148_nearl", "char_144_red", "char_158_milu", "char_173_slchan", "char_174_slbell",
+          "char_101_sora", "char_215_mantic", "char_241_panda", "char_274_astesi", "char_279_excu",
+          "char_243_waaifu", "char_261_sddrag", "char_367_swllow", "char_254_vodfox"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_29_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-08-30T11:00Z",
+      "end": "2024-09-13T10:59Z",
+      "shop": {"six": "char_264_f12yin", "five": "char_1024_hbisc2"},
+      "off": {"six": ["char_332_archet"], "five": ["char_4109_baslin", "char_492_quercu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_29_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-08-27T11:00Z",
+      "end": "2024-09-10T10:59Z",
+      "shop": {"six": "char_340_shwaz", "five": "char_107_liskam"},
+      "off": {"six": ["char_197_poca"], "five": ["char_108_silent", "char_294_ayer"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_29_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-08-16T11:00Z",
+      "end": "2024-08-30T10:59Z",
+      "shop": {"six": "char_300_phenxi", "five": "char_433_windft"},
+      "off": {"six": ["char_1033_swire2"], "five": ["char_494_vendla", "char_4015_spuria"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_29_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-08-13T11:00Z",
+      "end": "2024-08-27T10:59Z",
+      "shop": {"six": "char_213_mostma", "five": "char_166_skfire"},
+      "off": {"six": ["char_250_phatom"], "five": ["char_344_beewax", "char_195_glassb"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_29_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-08-02T11:00Z",
+      "end": "2024-08-16T10:59Z",
+      "shop": {"six": "char_293_thorns", "five": "char_455_nothin"},
+      "off": {"six": ["char_4080_lin"], "five": ["char_4032_provs", "char_497_ctable"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_28_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-07-30T11:00Z",
+      "end": "2024-08-13T10:59Z",
+      "shop": {"six": "char_2013_cerber", "five": "char_115_headbr"},
+      "off": {"six": ["char_180_amgoat"], "five": ["char_241_panda", "char_215_mantic"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_28_0_5",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-07-19T11:00Z",
+      "end": "2024-08-02T10:59Z",
+      "shop": {"six": "char_377_gdglow", "five": "char_4040_rockr"},
+      "off": {"six": ["char_430_fartth"], "five": ["char_4071_peper", "char_464_cement"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_28_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-07-16T11:00Z",
+      "end": "2024-07-30T10:59Z",
+      "shop": {"six": "char_147_shining", "five": "char_148_nearl"},
+      "off": {"six": ["char_291_aglina"], "five": ["char_158_milu", "char_226_hmau"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_28_0_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-07-05T11:00Z",
+      "end": "2024-07-19T10:59Z",
+      "shop": {"six": "char_426_billro", "five": "char_363_toddi"},
+      "off": {"six": ["char_416_zumama"], "five": ["char_489_serum", "char_4105_almond"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_ATTAIN_EN_28_0_1",
+      "pool": "kernel",
+      "type": "recall",
+      "start": "2024-07-02T11:00Z",
+      "end": "2024-07-16T10:59Z",
+      "shop": null,
+      "guarantee": [
+        "char_103_angel", "char_112_siege", "char_134_ifrit", "char_180_amgoat", "char_291_aglina",
+        "char_147_shining", "char_179_cgbird", "char_136_hsguma", "char_202_demkni", "char_172_svrash",
+        "char_263_skadi", "char_010_chen", "char_340_shwaz", "char_188_helage", "char_248_mgllan",
+        "char_213_mostma", "char_017_huang", "char_225_haak", "char_2013_cerber", "char_222_bpipe",
+        "char_250_phatom", "char_197_poca", "char_358_lisa"
+      ],
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "ATTAIN_EN_28_0_2",
+      "pool": "standard",
+      "type": "recall",
+      "start": "2024-07-02T07:00Z",
+      "end": "2024-07-16T10:59Z",
+      "shop": null,
+      "guarantee": [
+        "char_400_weedy", "char_293_thorns", "char_416_zumama", "char_350_surtr", "char_423_blemsh",
+        "char_311_mudrok", "char_264_f12yin", "char_332_archet", "char_362_saga", "char_472_pasngr",
+        "char_003_kalts", "char_426_billro", "char_485_pallas", "char_437_mizuki", "char_479_sleach",
+        "char_430_fartth", "char_420_flamtl", "char_206_gnosis", "char_322_lmlee", "char_377_gdglow",
+        "char_300_phenxi", "char_4039_horn", "char_4009_irene", "char_4046_ebnhlz", "char_4048_doroth",
+        "char_4055_bgsnow", "char_4064_mlynar", "char_4072_ironmn", "char_4065_judge", "char_1020_reed2"
+      ],
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_27_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-06-21T11:00Z",
+      "end": "2024-07-05T10:59Z",
+      "shop": {"six": "char_322_lmlee", "five": "char_4016_kazema"},
+      "off": {"six": ["char_4065_judge"], "five": ["char_488_buildr", "char_341_sntlla"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_27_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-06-18T11:00Z",
+      "end": "2024-07-02T10:59Z",
+      "shop": {"six": "char_017_huang", "five": "char_144_red"},
+      "off": {"six": ["char_103_angel"], "five": ["char_242_otter", "char_164_nightm"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_27_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-06-07T11:00Z",
+      "end": "2024-06-21T10:59Z",
+      "shop": {"six": "char_362_saga", "five": "char_421_crow"},
+      "off": {"six": ["char_4009_irene"], "five": ["char_493_firwhl", "char_415_flint"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_27_0_4",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-06-04T11:00Z",
+      "end": "2024-06-18T10:59Z",
+      "shop": {"six": "char_172_svrash", "five": "char_129_bluep"},
+      "off": {"six": ["char_179_cgbird"], "five": ["char_102_texas", "char_128_plosis"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_27_0_5",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-05-24T11:00Z",
+      "end": "2024-06-07T10:59Z",
+      "shop": {"six": "char_311_mudrok", "five": "char_492_quercu"},
+      "off": {"six": ["char_1032_excu2"], "five": ["char_4015_spuria", "char_433_windft"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_27_0_3",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2024-05-21T11:00Z",
+      "end": "2024-06-04T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_112_siege", "char_134_ifrit", "char_202_demkni", "char_263_skadi", "char_010_chen",
+          "char_340_shwaz", "char_188_helage", "char_248_mgllan", "char_213_mostma", "char_225_haak",
+          "char_250_phatom", "char_197_poca"
+        ],
+        "five": [
+          "char_115_headbr", "char_102_texas", "char_140_whitew", "char_143_ghost", "char_204_platnm",
+          "char_219_meteo", "char_166_skfire", "char_108_silent", "char_171_bldsk", "char_144_red",
+          "char_107_liskam", "char_145_prove", "char_158_milu", "char_173_slchan", "char_195_glassb",
+          "char_101_sora", "char_215_mantic", "char_308_swire", "char_326_glacus", "char_274_astesi",
+          "char_279_excu", "char_243_waaifu", "char_261_sddrag", "char_226_hmau"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_27_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-05-10T11:00Z",
+      "end": "2024-05-24T10:59Z",
+      "shop": {"six": "char_206_gnosis", "five": "char_475_akafyu"},
+      "off": {"six": ["char_4046_ebnhlz"], "five": ["char_4006_melnte", "char_431_ashlok"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_27_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-05-07T11:00Z",
+      "end": "2024-05-21T10:59Z",
+      "shop": {"six": "char_2013_cerber", "five": "char_143_ghost"},
+      "off": {"six": ["char_358_lisa"], "five": ["char_140_whitew", "char_349_chiave"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_27_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-04-26T11:00Z",
+      "end": "2024-05-10T10:59Z",
+      "shop": {"six": "char_003_kalts", "five": "char_476_blkngt"},
+      "off": {"six": ["char_4027_heyak"], "five": ["char_4014_lunacu", "char_4032_provs"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_27_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-04-23T11:00Z",
+      "end": "2024-05-07T10:59Z",
+      "shop": {"six": "char_222_bpipe", "five": "char_204_platnm"},
+      "off": {"six": ["char_136_hsguma"], "five": ["char_254_vodfox", "char_243_waaifu"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_26_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-04-12T11:00Z",
+      "end": "2024-04-26T10:59Z",
+      "shop": {"six": "char_472_pasngr", "five": "char_218_cuttle"},
+      "off": {"six": ["char_300_phenxi"], "five": ["char_492_quercu", "char_436_whispr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_26_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-04-09T11:00Z",
+      "end": "2024-04-23T10:59Z",
+      "shop": {"six": "char_112_siege", "five": "char_101_sora"},
+      "off": {"six": ["char_188_helage"], "five": ["char_326_glacus", "char_174_slbell"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_26_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-03-29T11:00Z",
+      "end": "2024-04-12T10:59Z",
+      "shop": {"six": "char_420_flamtl", "five": "char_489_serum"},
+      "off": {"six": ["char_4082_qiubai"], "five": ["char_455_nothin", "char_4083_chimes"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_26_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-03-26T11:00Z",
+      "end": "2024-04-09T10:59Z",
+      "shop": {"six": "char_250_phatom", "five": "char_106_franka"},
+      "off": {"six": ["char_213_mostma"], "five": ["char_173_slchan", "char_274_astesi"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_26_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-03-15T11:00Z",
+      "end": "2024-03-29T10:59Z",
+      "shop": {"six": "char_332_archet", "five": "char_338_iris"},
+      "off": {"six": ["char_426_billro"], "five": ["char_493_firwhl", "char_478_kirara"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_26_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-03-12T11:00Z",
+      "end": "2024-03-26T10:59Z",
+      "shop": {"six": "char_202_demkni", "five": "char_171_bldsk"},
+      "off": {"six": ["char_134_ifrit"], "five": ["char_140_whitew", "char_145_prove"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_26_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-03-01T11:00Z",
+      "end": "2024-03-15T10:59Z",
+      "shop": {"six": "char_430_fartth", "five": "char_431_ashlok"},
+      "off": {"six": ["char_4080_lin"], "five": ["char_415_flint", "char_363_toddi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_25_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-02-27T11:00Z",
+      "end": "2024-03-12T10:59Z",
+      "shop": {"six": "char_248_mgllan", "five": "char_201_moeshd"},
+      "off": {"six": ["char_225_haak"], "five": ["char_219_meteo", "char_148_nearl"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_25_0_9",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-02-16T11:00Z",
+      "end": "2024-03-01T10:59Z",
+      "shop": {"six": "char_264_f12yin", "five": "char_214_kafka"},
+      "off": {"six": ["char_1020_reed2"], "five": ["char_433_windft", "char_401_elysm"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_25_0_4",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2024-02-13T11:00Z",
+      "end": "2024-02-27T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_103_angel", "char_180_amgoat", "char_291_aglina", "char_147_shining", "char_136_hsguma",
+          "char_263_skadi", "char_010_chen", "char_188_helage", "char_017_huang", "char_225_haak",
+          "char_222_bpipe", "char_358_lisa"
+        ],
+        "five": [
+          "char_128_plosis", "char_106_franka", "char_129_bluep", "char_242_otter", "char_108_silent",
+          "char_148_nearl", "char_107_liskam", "char_201_moeshd", "char_174_slbell", "char_241_panda",
+          "char_164_nightm", "char_261_sddrag", "char_356_broca", "char_367_swllow", "char_226_hmau",
+          "char_306_leizi", "char_379_sesa", "char_254_vodfox", "char_373_lionhd", "char_294_ayer",
+          "char_378_asbest", "char_343_tknogi", "char_349_chiave", "char_344_beewax"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_25_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-02-02T11:00Z",
+      "end": "2024-02-16T10:59Z",
+      "shop": {"six": "char_416_zumama", "five": "char_346_aosta"},
+      "off": {"six": ["char_206_gnosis"], "five": ["char_421_crow", "char_4014_lunacu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_25_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-01-30T11:00Z",
+      "end": "2024-02-13T10:59Z",
+      "shop": {"six": "char_197_poca", "five": "char_378_asbest"},
+      "off": {"six": ["char_010_chen"], "five": ["char_373_lionhd", "char_343_tknogi"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_25_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-01-19T11:00Z",
+      "end": "2024-02-02T10:59Z",
+      "shop": {"six": "char_479_sleach", "five": "char_473_mberry"},
+      "off": {"six": ["char_377_gdglow"], "five": ["char_492_quercu", "char_476_blkngt"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_25_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-01-16T11:00Z",
+      "end": "2024-01-30T10:59Z",
+      "shop": {"six": "char_180_amgoat", "five": "char_308_swire"},
+      "off": {"six": ["char_340_shwaz"], "five": ["char_367_swllow", "char_215_mantic"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_25_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2024-01-05T11:00Z",
+      "end": "2024-01-19T10:59Z",
+      "shop": {"six": "char_293_thorns", "five": "char_365_aprl"},
+      "off": {"six": ["char_4048_doroth"], "five": ["char_4016_kazema", "char_218_cuttle"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_25_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2024-01-02T11:00Z",
+      "end": "2024-01-16T10:59Z",
+      "shop": {"six": "char_103_angel", "five": "char_279_excu"},
+      "off": {"six": ["char_112_siege"], "five": ["char_306_leizi", "char_226_hmau"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_25_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-12-22T11:00Z",
+      "end": "2024-01-05T10:59Z",
+      "shop": {"six": "char_350_surtr", "five": "char_422_aurora"},
+      "off": {"six": ["char_003_kalts"], "five": ["char_4083_chimes", "char_4071_peper"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_24_0_5",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2023-12-19T11:00Z",
+      "end": "2024-01-02T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_261_sddrag"},
+      "off": {"six": ["char_147_shining"], "five": ["char_356_broca", "char_367_swllow"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_24_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-12-08T11:00Z",
+      "end": "2023-12-22T10:59Z",
+      "shop": {"six": "char_437_mizuki", "five": "char_455_nothin"},
+      "off": {"six": ["char_4065_judge"], "five": ["char_1024_hbisc2", "char_489_serum"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "FESCLASSIC_EN_24_0_4",
+      "pool": "kernel",
+      "type": "locating",
+      "start": "2023-12-05T11:00Z",
+      "end": "2023-12-19T10:59Z",
+      "shop": null,
+      "choices": {
+        "six": [
+          "char_112_siege", "char_134_ifrit", "char_180_amgoat", "char_179_cgbird", "char_202_demkni",
+          "char_172_svrash", "char_340_shwaz", "char_248_mgllan", "char_213_mostma", "char_225_haak",
+          "char_2013_cerber", "char_197_poca"
+        ],
+        "five": [
+          "char_128_plosis", "char_115_headbr", "char_102_texas", "char_140_whitew", "char_143_ghost",
+          "char_204_platnm", "char_219_meteo", "char_166_skfire", "char_242_otter", "char_171_bldsk",
+          "char_148_nearl", "char_144_red", "char_145_prove", "char_158_milu", "char_173_slchan",
+          "char_174_slbell", "char_195_glassb", "char_101_sora", "char_215_mantic", "char_308_swire",
+          "char_326_glacus", "char_274_astesi", "char_279_excu", "char_243_waaifu"
+        ]
+      },
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_24_0_5",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-11-24T11:00Z",
+      "end": "2023-12-08T10:59Z",
+      "shop": {"six": "char_400_weedy", "five": "char_415_flint"},
+      "off": {"six": ["char_420_flamtl"], "five": ["char_363_toddi", "char_338_iris"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_24_0_3",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2023-11-21T11:00Z",
+      "end": "2023-12-05T10:59Z",
+      "shop": {"six": "char_358_lisa", "five": "char_294_ayer"},
+      "off": {"six": ["char_263_skadi"], "five": ["char_129_bluep", "char_107_liskam"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_24_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-11-10T11:00Z",
+      "end": "2023-11-24T10:59Z",
+      "shop": {"six": "char_485_pallas", "five": "char_401_elysm"},
+      "off": {"six": ["char_332_archet"], "five": ["char_365_aprl", "char_422_aurora"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_24_0_2",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2023-11-07T11:00Z",
+      "end": "2023-11-21T10:59Z",
+      "shop": {"six": "char_136_hsguma", "five": "char_108_silent"},
+      "off": {"six": ["char_222_bpipe"], "five": ["char_106_franka", "char_241_panda"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_24_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-10-27T11:00Z",
+      "end": "2023-11-10T10:59Z",
+      "shop": {"six": "char_423_blemsh", "five": "char_421_crow"},
+      "off": {"six": ["char_4064_mlynar"], "five": ["char_4014_lunacu", "char_297_hamoni"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "CLASSIC_EN_24_0_1",
+      "pool": "kernel",
+      "type": "normal",
+      "start": "2023-10-24T12:00Z",
+      "end": "2023-11-07T10:59Z",
+      "shop": {"six": "char_188_helage", "five": "char_102_texas"},
+      "off": {"six": ["char_017_huang"], "five": ["char_379_sesa", "char_254_vodfox"]},
+      "source": {"operators": "game", "shop_five": "game"}
+    },
+    {
+      "id": "NORM_EN_23_2_5",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-10-13T11:00Z",
+      "end": "2023-10-27T10:59Z",
+      "shop": {"six": "char_362_saga", "five": "char_436_whispr"},
+      "off": {"six": ["char_437_mizuki"], "five": ["char_214_kafka", "char_1027_greyy2"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_23_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-09-29T11:00Z",
+      "end": "2023-10-13T10:59Z",
+      "shop": {"six": "char_311_mudrok", "five": "char_343_tknogi"},
+      "off": {"six": ["char_264_f12yin"], "five": ["char_344_beewax", "char_346_aosta"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_23_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-09-15T11:00Z",
+      "end": "2023-09-29T10:59Z",
+      "shop": {"six": "char_250_phatom", "five": "char_478_kirara"},
+      "off": {"six": ["char_350_surtr"], "five": ["char_215_mantic", "char_373_lionhd"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_22_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-09-01T11:00Z",
+      "end": "2023-09-15T10:59Z",
+      "shop": {"six": "char_426_billro", "five": "char_145_prove"},
+      "off": {"six": ["char_010_chen"], "five": ["char_164_nightm", "char_261_sddrag"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_22_2_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-08-18T11:00Z",
+      "end": "2023-09-01T10:59Z",
+      "shop": {"six": "char_340_shwaz", "five": "char_241_panda"},
+      "off": {"six": ["char_213_mostma"], "five": ["char_492_quercu", "char_129_bluep"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_22_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-08-04T11:00Z",
+      "end": "2023-08-18T10:59Z",
+      "shop": {"six": "char_180_amgoat", "five": "char_475_akafyu"},
+      "off": {"six": ["char_423_blemsh"], "five": ["char_497_ctable", "char_148_nearl"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_22_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-07-21T11:00Z",
+      "end": "2023-08-04T10:59Z",
+      "shop": {"six": "char_003_kalts", "five": "char_226_hmau"},
+      "off": {"six": ["char_4055_bgsnow"], "five": ["char_195_glassb", "char_102_texas"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "ATTAIN_EN_22_1_2",
+      "pool": "standard",
+      "type": "recall",
+      "start": "2023-07-14T12:00Z",
+      "end": "2023-07-28T10:59Z",
+      "shop": null,
+      "guarantee": [
+        "char_103_angel", "char_112_siege", "char_134_ifrit", "char_180_amgoat", "char_291_aglina",
+        "char_147_shining", "char_179_cgbird", "char_136_hsguma", "char_202_demkni", "char_172_svrash",
+        "char_263_skadi", "char_010_chen", "char_340_shwaz", "char_188_helage", "char_248_mgllan",
+        "char_213_mostma", "char_017_huang", "char_225_haak", "char_2013_cerber", "char_222_bpipe",
+        "char_250_phatom", "char_400_weedy", "char_197_poca", "char_358_lisa", "char_293_thorns",
+        "char_416_zumama", "char_350_surtr", "char_423_blemsh", "char_311_mudrok", "char_264_f12yin",
+        "char_332_archet", "char_362_saga", "char_472_pasngr", "char_003_kalts", "char_426_billro",
+        "char_485_pallas", "char_437_mizuki", "char_479_sleach", "char_430_fartth", "char_420_flamtl",
+        "char_206_gnosis"
+      ],
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_21_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-07-07T11:00Z",
+      "end": "2023-07-21T10:59Z",
+      "shop": {"six": "char_222_bpipe", "five": "char_242_otter"},
+      "off": {"six": ["char_188_helage"], "five": ["char_1024_hbisc2", "char_115_headbr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_21_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-06-23T11:00Z",
+      "end": "2023-07-07T10:59Z",
+      "shop": {"six": "char_263_skadi", "five": "char_363_toddi"},
+      "off": {"six": ["char_4046_ebnhlz"], "five": ["char_415_flint", "char_401_elysm"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_21_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-06-09T11:00Z",
+      "end": "2023-06-23T10:59Z",
+      "shop": {"six": "char_472_pasngr", "five": "char_108_silent"},
+      "off": {"six": ["char_003_kalts"], "five": ["char_433_windft", "char_365_aprl"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_21_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-05-26T11:00Z",
+      "end": "2023-06-09T10:59Z",
+      "shop": {"six": "char_2013_cerber", "five": "char_218_cuttle"},
+      "off": {"six": ["char_4009_irene"], "five": ["char_171_bldsk", "char_107_liskam"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_20_4_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-05-12T11:00Z",
+      "end": "2023-05-26T10:59Z",
+      "shop": {"six": "char_136_hsguma", "five": "char_338_iris"},
+      "off": {"six": ["char_293_thorns"], "five": ["char_367_swllow", "char_326_glacus"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_20_4_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-04-28T11:00Z",
+      "end": "2023-05-12T10:59Z",
+      "shop": {"six": "char_332_archet", "five": "char_306_leizi"},
+      "off": {"six": ["char_420_flamtl"], "five": ["char_431_ashlok", "char_349_chiave"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_20_2_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-04-14T11:00Z",
+      "end": "2023-04-28T10:59Z",
+      "shop": {"six": "char_134_ifrit", "five": "char_373_lionhd"},
+      "off": {"six": ["char_400_weedy"], "five": ["char_226_hmau", "char_140_whitew"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_20_2_1",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-03-31T11:00Z",
+      "end": "2023-04-14T10:59Z",
+      "shop": {"six": "char_147_shining", "five": "char_214_kafka"},
+      "off": {"six": ["char_485_pallas"], "five": ["char_475_akafyu", "char_378_asbest"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_20_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-03-17T11:00Z",
+      "end": "2023-03-31T10:59Z",
+      "shop": {"six": "char_264_f12yin", "five": "char_379_sesa"},
+      "off": {"six": ["char_362_saga"], "five": ["char_343_tknogi", "char_476_blkngt"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_19_3_1",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-03-03T11:00Z",
+      "end": "2023-03-17T10:59Z",
+      "shop": {"six": "char_197_poca", "five": "char_243_waaifu"},
+      "off": {"six": ["char_250_phatom"], "five": ["char_4016_kazema", "char_308_swire"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_19_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-02-17T11:00Z",
+      "end": "2023-03-03T10:59Z",
+      "shop": {"six": "char_103_angel", "five": "char_436_whispr"},
+      "off": {"six": ["char_300_phenxi"], "five": ["char_489_serum", "char_274_astesi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_19_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-02-03T11:00Z",
+      "end": "2023-02-17T10:59Z",
+      "shop": {"six": "char_311_mudrok", "five": "char_344_beewax"},
+      "off": {"six": ["char_172_svrash"], "five": ["char_356_broca", "char_492_quercu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_19_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-01-20T11:00Z",
+      "end": "2023-02-03T10:59Z",
+      "shop": {"six": "char_225_haak", "five": "char_101_sora"},
+      "off": {"six": ["char_377_gdglow"], "five": ["char_158_milu", "char_143_ghost"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_18_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2023-01-06T11:00Z",
+      "end": "2023-01-20T10:59Z",
+      "shop": {"six": "char_017_huang", "five": "char_346_aosta"},
+      "off": {"six": ["char_479_sleach"], "five": ["char_401_elysm", "char_338_iris"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_17_4_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-12-23T11:00Z",
+      "end": "2023-01-06T10:59Z",
+      "shop": {"six": "char_423_blemsh", "five": "char_106_franka"},
+      "off": {"six": ["char_332_archet"], "five": ["char_421_crow", "char_173_slchan"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_17_4_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-12-09T11:00Z",
+      "end": "2022-12-23T10:59Z",
+      "shop": {"six": "char_188_helage", "five": "char_215_mantic"},
+      "off": {"six": ["char_437_mizuki"], "five": ["char_344_beewax", "char_476_blkngt"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_17_2_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-11-25T11:00Z",
+      "end": "2022-12-09T10:59Z",
+      "shop": {"six": "char_213_mostma", "five": "char_365_aprl"},
+      "off": {"six": ["char_322_lmlee"], "five": ["char_164_nightm", "char_174_slbell"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_17_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-11-11T11:00Z",
+      "end": "2022-11-25T10:59Z",
+      "shop": {"six": "char_350_surtr", "five": "char_422_aurora"},
+      "off": {"six": ["char_311_mudrok"], "five": ["char_214_kafka", "char_356_broca"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_17_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-10-28T11:00Z",
+      "end": "2022-11-11T10:59Z",
+      "shop": {"six": "char_340_shwaz", "five": "char_367_swllow"},
+      "off": {"six": ["char_206_gnosis"], "five": ["char_144_red", "char_195_glassb"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_16_3_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-10-14T11:00Z",
+      "end": "2022-10-28T10:59Z",
+      "shop": {"six": "char_248_mgllan", "five": "char_415_flint"},
+      "off": {"six": ["char_112_siege"], "five": ["char_261_sddrag", "char_254_vodfox"]},
+      "source": {"operators": "history", "shop_five": "override"}
+    },
+    {
+      "id": "NORM_EN_16_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-09-30T11:00Z",
+      "end": "2022-10-14T10:59Z",
+      "shop": {"six": "char_416_zumama", "five": "char_326_glacus"},
+      "off": {"six": ["char_358_lisa"], "five": ["char_346_aosta", "char_101_sora"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_16_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-09-16T11:00Z",
+      "end": "2022-09-30T10:59Z",
+      "shop": {"six": "char_010_chen", "five": "char_201_moeshd"},
+      "off": {"six": ["char_222_bpipe"], "five": ["char_373_lionhd", "char_436_whispr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_16_2_1",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-09-02T11:00Z",
+      "end": "2022-09-16T10:59Z",
+      "shop": {"six": "char_180_amgoat", "five": "char_218_cuttle"},
+      "off": {"six": ["char_197_poca"], "five": ["char_455_nothin", "char_242_otter"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_16_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-08-19T11:00Z",
+      "end": "2022-09-02T10:59Z",
+      "shop": {"six": "char_293_thorns", "five": "char_274_astesi"},
+      "off": {"six": ["char_423_blemsh"], "five": ["char_489_serum", "char_243_waaifu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_15_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-08-05T11:00Z",
+      "end": "2022-08-19T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_349_chiave"},
+      "off": {"six": ["char_420_flamtl"], "five": ["char_431_ashlok", "char_226_hmau"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_15_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-07-22T11:00Z",
+      "end": "2022-08-05T10:59Z",
+      "shop": {"six": "char_179_cgbird", "five": "char_254_vodfox"},
+      "off": {"six": ["char_430_fartth"], "five": ["char_379_sesa", "char_306_leizi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "ATTAIN_EN_15_2_1",
+      "pool": "standard",
+      "type": "recall",
+      "start": "2022-07-15T11:00Z",
+      "end": "2022-07-29T10:59Z",
+      "shop": null,
+      "guarantee": [
+        "char_103_angel", "char_112_siege", "char_134_ifrit", "char_180_amgoat", "char_291_aglina",
+        "char_147_shining", "char_179_cgbird", "char_136_hsguma", "char_202_demkni", "char_172_svrash",
+        "char_263_skadi", "char_010_chen", "char_340_shwaz", "char_188_helage", "char_248_mgllan",
+        "char_213_mostma", "char_017_huang", "char_225_haak", "char_2013_cerber", "char_222_bpipe",
+        "char_250_phatom", "char_400_weedy", "char_197_poca", "char_358_lisa", "char_293_thorns",
+        "char_416_zumama", "char_350_surtr", "char_423_blemsh", "char_311_mudrok", "char_264_f12yin"
+      ],
+      "source": {"operators": "game"}
+    },
+    {
+      "id": "NORM_EN_15_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-07-08T11:00Z",
+      "end": "2022-07-22T10:59Z",
+      "shop": {"six": "char_250_phatom", "five": "char_308_swire"},
+      "off": {"six": ["char_134_ifrit"], "five": ["char_158_milu", "char_473_mberry"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_14_3_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-06-24T11:00Z",
+      "end": "2022-07-08T10:59Z",
+      "shop": {"six": "char_202_demkni", "five": "char_378_asbest"},
+      "off": {"six": ["char_479_sleach"], "five": ["char_356_broca", "char_106_franka"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_14_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-06-10T11:00Z",
+      "end": "2022-06-24T10:59Z",
+      "shop": {"six": "char_172_svrash", "five": "char_401_elysm"},
+      "off": {"six": ["char_225_haak"], "five": ["char_144_red", "char_148_nearl"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_14_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-05-27T11:00Z",
+      "end": "2022-06-10T10:59Z",
+      "shop": {"six": "char_400_weedy", "five": "char_164_nightm"},
+      "off": {"six": ["char_147_shining"], "five": ["char_143_ghost", "char_140_whitew"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_14_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-05-13T11:00Z",
+      "end": "2022-05-27T10:59Z",
+      "shop": {"six": "char_263_skadi", "five": "char_343_tknogi"},
+      "off": {"six": ["char_2013_cerber"], "five": ["char_166_skfire", "char_421_crow"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_14_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-04-29T11:00Z",
+      "end": "2022-05-13T10:59Z",
+      "shop": {"six": "char_213_mostma", "five": "char_294_ayer"},
+      "off": {"six": ["char_437_mizuki"], "five": ["char_174_slbell", "char_241_panda"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_13_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-04-15T11:00Z",
+      "end": "2022-04-29T10:59Z",
+      "shop": {"six": "char_358_lisa", "five": "char_171_bldsk"},
+      "off": {"six": ["char_188_helage"], "five": ["char_254_vodfox", "char_349_chiave"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_13_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-04-01T11:00Z",
+      "end": "2022-04-15T10:59Z",
+      "shop": {"six": "char_103_angel", "five": "char_173_slchan"},
+      "off": {"six": ["char_017_huang"], "five": ["char_326_glacus", "char_279_excu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_13_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-03-18T11:00Z",
+      "end": "2022-04-01T10:59Z",
+      "shop": {"six": "char_136_hsguma", "five": "char_373_lionhd"},
+      "off": {"six": ["char_485_pallas"], "five": ["char_436_whispr", "char_367_swllow"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_12_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-03-04T11:00Z",
+      "end": "2022-03-18T10:59Z",
+      "shop": {"six": "char_197_poca", "five": "char_128_plosis"},
+      "off": {"six": ["char_180_amgoat"], "five": ["char_478_kirara", "char_101_sora"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_12_2_1",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-02-18T11:00Z",
+      "end": "2022-03-04T10:59Z",
+      "shop": {"six": "char_202_demkni", "five": "char_129_bluep"},
+      "off": {"six": ["char_426_billro"], "five": ["char_201_moeshd", "char_475_akafyu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_12_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-02-04T11:00Z",
+      "end": "2022-02-18T10:59Z",
+      "shop": {"six": "char_147_shining", "five": "char_379_sesa"},
+      "off": {"six": ["char_003_kalts"], "five": ["char_363_toddi", "char_261_sddrag"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_12_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-01-21T11:00Z",
+      "end": "2022-02-04T10:59Z",
+      "shop": {"six": "char_222_bpipe", "five": "char_195_glassb"},
+      "off": {"six": ["char_472_pasngr"], "five": ["char_226_hmau", "char_242_otter"]},
+      "source": {"operators": "history", "shop_five": "override"}
+    },
+    {
+      "id": "NORM_EN_11_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2022-01-07T11:00Z",
+      "end": "2022-01-21T10:59Z",
+      "shop": {"six": "char_248_mgllan", "five": "char_102_texas"},
+      "off": {"six": ["char_291_aglina"], "five": ["char_338_iris", "char_378_asbest"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_11_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-12-24T11:00Z",
+      "end": "2022-01-07T10:59Z",
+      "shop": {"six": "char_010_chen", "five": "char_306_leizi"},
+      "off": {"six": ["char_213_mostma"], "five": ["char_219_meteo", "char_274_astesi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_11_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-12-10T11:00Z",
+      "end": "2021-12-24T10:59Z",
+      "shop": {"six": "char_2013_cerber", "five": "char_145_prove"},
+      "off": {"six": ["char_350_surtr"], "five": ["char_455_nothin", "char_115_headbr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_10_3_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-11-26T11:00Z",
+      "end": "2021-12-10T10:59Z",
+      "shop": {"six": "char_263_skadi", "five": "char_158_milu"},
+      "off": {"six": ["char_362_saga"], "five": ["char_215_mantic", "char_436_whispr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_10_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-11-12T11:00Z",
+      "end": "2021-11-26T10:59Z",
+      "shop": {"six": "char_112_siege", "five": "char_356_broca"},
+      "off": {"six": ["char_332_archet"], "five": ["char_129_bluep", "char_144_red"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_10_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-10-29T11:00Z",
+      "end": "2021-11-12T10:59Z",
+      "shop": {"six": "char_225_haak", "five": "char_261_sddrag"},
+      "off": {"six": ["char_416_zumama"], "five": ["char_214_kafka", "char_344_beewax"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_10_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-10-15T11:00Z",
+      "end": "2021-10-29T10:59Z",
+      "shop": {"six": "char_172_svrash", "five": "char_140_whitew"},
+      "off": {"six": ["char_264_f12yin"], "five": ["char_343_tknogi", "char_306_leizi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_10_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-10-01T11:00Z",
+      "end": "2021-10-15T10:59Z",
+      "shop": {"six": "char_188_helage", "five": "char_367_swllow"},
+      "off": {"six": ["char_311_mudrok"], "five": ["char_294_ayer", "char_143_ghost"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_9_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-09-17T11:00Z",
+      "end": "2021-10-01T10:59Z",
+      "shop": {"six": "char_017_huang", "five": "char_101_sora"},
+      "off": {"six": ["char_358_lisa"], "five": ["char_308_swire", "char_173_slchan"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_9_2_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-09-03T11:00Z",
+      "end": "2021-09-17T10:59Z",
+      "shop": {"six": "char_179_cgbird", "five": "char_243_waaifu"},
+      "off": {"six": ["char_136_hsguma"], "five": ["char_201_moeshd", "char_115_headbr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_9_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-08-20T11:00Z",
+      "end": "2021-09-03T10:59Z",
+      "shop": {"six": "char_180_amgoat", "five": "char_107_liskam"},
+      "off": {"six": ["char_340_shwaz"], "five": ["char_106_franka", "char_346_aosta"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_9_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-08-06T11:00Z",
+      "end": "2021-08-20T10:59Z",
+      "shop": {"six": "char_213_mostma", "five": "char_241_panda"},
+      "off": {"six": ["char_423_blemsh"], "five": ["char_367_swllow", "char_436_whispr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_8_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-07-23T11:00Z",
+      "end": "2021-08-06T10:59Z",
+      "shop": {"six": "char_134_ifrit", "five": "char_219_meteo"},
+      "off": {"six": ["char_350_surtr"], "five": ["char_166_skfire", "char_261_sddrag"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_8_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-07-09T11:00Z",
+      "end": "2021-07-23T10:59Z",
+      "shop": {"six": "char_010_chen", "five": "char_274_astesi"},
+      "off": {"six": ["char_197_poca"], "five": ["char_365_aprl", "char_145_prove"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_8_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-06-25T11:00Z",
+      "end": "2021-07-09T10:59Z",
+      "shop": {"six": "char_340_shwaz", "five": "char_326_glacus"},
+      "off": {"six": ["char_017_huang"], "five": ["char_128_plosis", "char_415_flint"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_7_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-06-11T11:00Z",
+      "end": "2021-06-25T10:59Z",
+      "shop": {"six": "char_202_demkni", "five": "char_174_slbell"},
+      "off": {"six": ["char_416_zumama"], "five": ["char_254_vodfox", "char_164_nightm"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_7_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-05-28T11:00Z",
+      "end": "2021-06-11T10:59Z",
+      "shop": {"six": "char_103_angel", "five": "char_115_headbr"},
+      "off": {"six": ["char_400_weedy"], "five": ["char_306_leizi", "char_218_cuttle"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_7_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-05-14T11:00Z",
+      "end": "2021-05-28T10:59Z",
+      "shop": {"six": "char_188_helage", "five": "char_144_red"},
+      "off": {"six": ["char_291_aglina"], "five": ["char_344_beewax", "char_215_mantic"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_6_2_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-04-30T11:00Z",
+      "end": "2021-05-14T10:59Z",
+      "shop": {"six": "char_112_siege", "five": "char_279_excu"},
+      "off": {"six": ["char_293_thorns"], "five": ["char_343_tknogi", "char_102_texas"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_6_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-04-16T11:00Z",
+      "end": "2021-04-30T10:59Z",
+      "shop": {"six": "char_147_shining", "five": "char_148_nearl"},
+      "off": {"six": ["char_340_shwaz"], "five": ["char_241_panda", "char_274_astesi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_6_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-04-02T11:00Z",
+      "end": "2021-04-16T10:59Z",
+      "shop": {"six": "char_248_mgllan", "five": "char_242_otter"},
+      "off": {"six": ["char_250_phatom"], "five": ["char_294_ayer", "char_373_lionhd"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_5_3_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-03-19T11:00Z",
+      "end": "2021-04-02T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_166_skfire"},
+      "off": {"six": ["char_358_lisa"], "five": ["char_261_sddrag", "char_129_bluep"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_5_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-03-05T11:00Z",
+      "end": "2021-03-19T10:59Z",
+      "shop": {"six": "char_172_svrash", "five": "char_201_moeshd"},
+      "off": {"six": ["char_180_amgoat"], "five": ["char_107_liskam", "char_101_sora"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_5_2_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-02-19T11:00Z",
+      "end": "2021-03-05T10:59Z",
+      "shop": {"six": "char_134_ifrit", "five": "char_308_swire"},
+      "off": {"six": ["char_197_poca"], "five": ["char_379_sesa", "char_115_headbr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_5_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-02-05T11:00Z",
+      "end": "2021-02-19T10:59Z",
+      "shop": {"six": "char_010_chen", "five": "char_171_bldsk"},
+      "off": {"six": ["char_222_bpipe"], "five": ["char_195_glassb", "char_106_franka"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_5_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-01-22T11:00Z",
+      "end": "2021-02-05T10:59Z",
+      "shop": {"six": "char_179_cgbird", "five": "char_164_nightm"},
+      "off": {"six": ["char_248_mgllan"], "five": ["char_204_platnm", "char_306_leizi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_4_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2021-01-08T11:00Z",
+      "end": "2021-01-22T10:59Z",
+      "shop": {"six": "char_263_skadi", "five": "char_140_whitew"},
+      "off": {"six": ["char_2013_cerber"], "five": ["char_308_swire", "char_242_otter"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_4_2_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-12-25T11:00Z",
+      "end": "2021-01-08T10:59Z",
+      "shop": {"six": "char_136_hsguma", "five": "char_108_silent"},
+      "off": {"six": ["char_225_haak"], "five": ["char_174_slbell", "char_356_broca"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_4_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-12-11T11:00Z",
+      "end": "2020-12-25T10:59Z",
+      "shop": {"six": "char_112_siege", "five": "char_102_texas"},
+      "off": {"six": ["char_340_shwaz"], "five": ["char_166_skfire", "char_261_sddrag"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_4_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-11-27T11:00Z",
+      "end": "2020-12-11T10:59Z",
+      "shop": {"six": "char_147_shining", "five": "char_143_ghost"},
+      "off": {"six": ["char_010_chen"], "five": ["char_129_bluep", "char_219_meteo"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_3_3_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-11-13T11:00Z",
+      "end": "2020-11-27T10:59Z",
+      "shop": {"six": "char_103_angel", "five": "char_204_platnm"},
+      "off": {"six": ["char_172_svrash"], "five": ["char_215_mantic", "char_279_excu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_3_2_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-10-30T11:00Z",
+      "end": "2020-11-13T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_128_plosis"},
+      "off": {"six": ["char_188_helage"], "five": ["char_144_red", "char_274_astesi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_3_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-10-16T11:00Z",
+      "end": "2020-10-30T10:59Z",
+      "shop": {"six": "char_179_cgbird", "five": "char_173_slchan"},
+      "off": {"six": ["char_134_ifrit"], "five": ["char_108_silent", "char_243_waaifu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_3_1_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-10-02T11:00Z",
+      "end": "2020-10-16T10:59Z",
+      "shop": {"six": "char_180_amgoat", "five": "char_241_panda"},
+      "off": {"six": ["char_248_mgllan"], "five": ["char_171_bldsk", "char_201_moeshd"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_8_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-09-18T11:00Z",
+      "end": "2020-10-02T10:59Z",
+      "shop": {"six": "char_136_hsguma", "five": "char_215_mantic"},
+      "off": {"six": ["char_213_mostma"], "five": ["char_101_sora", "char_129_bluep"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_7_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-09-04T11:00Z",
+      "end": "2020-09-18T10:59Z",
+      "shop": {"six": "char_112_siege", "five": "char_145_prove"},
+      "off": {"six": ["char_263_skadi"], "five": ["char_102_texas", "char_143_ghost"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_6_0_8",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-08-21T11:00Z",
+      "end": "2020-09-04T10:59Z",
+      "shop": {"six": "char_202_demkni", "five": "char_106_franka"},
+      "off": {"six": ["char_340_shwaz"], "five": ["char_148_nearl", "char_326_glacus"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_6_0_7",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-08-07T11:00Z",
+      "end": "2020-08-21T10:59Z",
+      "shop": {"six": "char_147_shining", "five": "char_158_milu"},
+      "off": {"six": ["char_188_helage"], "five": ["char_242_otter", "char_204_platnm"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_6_0_5",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-07-24T11:00Z",
+      "end": "2020-08-07T10:59Z",
+      "shop": {"six": "char_172_svrash", "five": "char_107_liskam"},
+      "off": {"six": ["char_010_chen"], "five": ["char_308_swire", "char_274_astesi"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_6_0_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-07-10T11:00Z",
+      "end": "2020-07-24T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_219_meteo"},
+      "off": {"six": ["char_179_cgbird"], "five": ["char_115_headbr", "char_279_excu"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_6_0_1",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-06-26T11:00Z",
+      "end": "2020-07-10T10:59Z",
+      "shop": {"six": "char_134_ifrit", "five": "char_174_slbell"},
+      "off": {"six": ["char_248_mgllan"], "five": ["char_241_panda", "char_108_silent"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_5_0_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-06-12T11:00Z",
+      "end": "2020-06-26T10:59Z",
+      "shop": {"six": "char_112_siege", "five": "char_129_bluep"},
+      "off": {"six": ["char_202_demkni"], "five": ["char_171_bldsk", "char_173_slchan"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_5_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-05-29T11:00Z",
+      "end": "2020-06-12T10:59Z",
+      "shop": {"six": "char_136_hsguma", "five": "char_144_red"},
+      "off": {"six": ["char_103_angel"], "five": ["char_140_whitew", "char_148_nearl"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_4_0_6",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-05-15T11:00Z",
+      "end": "2020-05-29T10:59Z",
+      "shop": {"six": "char_134_ifrit", "five": "char_166_skfire"},
+      "off": {"six": ["char_263_skadi"], "five": ["char_107_liskam", "char_164_nightm"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_4_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-05-01T11:00Z",
+      "end": "2020-05-15T10:59Z",
+      "shop": {"six": "char_147_shining", "five": "char_101_sora"},
+      "off": {"six": ["char_291_aglina"], "five": ["char_128_plosis", "char_195_glassb"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_4_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-04-17T11:00Z",
+      "end": "2020-05-01T10:59Z",
+      "shop": {"six": "char_179_cgbird", "five": "char_171_bldsk"},
+      "off": {"six": ["char_136_hsguma"], "five": ["char_140_whitew", "char_102_texas"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_3_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-04-03T11:00Z",
+      "end": "2020-04-17T10:59Z",
+      "shop": {"six": "char_202_demkni", "five": "char_158_milu"},
+      "off": {"six": ["char_134_ifrit"], "five": ["char_106_franka", "char_204_platnm"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_2_0_4",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-03-20T11:00Z",
+      "end": "2020-04-03T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_115_headbr"},
+      "off": {"six": ["char_172_svrash"], "five": ["char_215_mantic", "char_173_slchan"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_2_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-03-06T11:00Z",
+      "end": "2020-03-20T10:59Z",
+      "shop": {"six": "char_112_siege", "five": "char_148_nearl"},
+      "off": {"six": ["char_103_angel"], "five": ["char_145_prove", "char_128_plosis"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_1_0_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-02-21T11:00Z",
+      "end": "2020-03-06T10:59Z",
+      "shop": {"six": "char_134_ifrit", "five": "char_140_whitew"},
+      "off": {"six": ["char_180_amgoat"], "five": ["char_242_otter", "char_108_silent"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_1_0_2",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-02-07T11:00Z",
+      "end": "2020-02-21T10:59Z",
+      "shop": {"six": "char_202_demkni", "five": "char_143_ghost"},
+      "off": {"six": ["char_147_shining"], "five": ["char_195_glassb", "char_144_red"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_0_1_3",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-01-24T11:00Z",
+      "end": "2020-02-07T10:59Z",
+      "shop": {"six": "char_179_cgbird", "five": "char_102_texas"},
+      "off": {"six": ["char_112_siege"], "five": ["char_204_platnm", "char_106_franka"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    },
+    {
+      "id": "NORM_EN_0_1_1",
+      "pool": "standard",
+      "type": "normal",
+      "start": "2020-01-16T00:00Z",
+      "end": "2020-01-24T10:59Z",
+      "shop": {"six": "char_291_aglina", "five": "char_201_moeshd"},
+      "off": {"six": ["char_103_angel"], "five": ["char_166_skfire", "char_115_headbr"]},
+      "source": {"operators": "history", "shop_five": "history"}
+    }
+  ],
+  "attention": []
+}
