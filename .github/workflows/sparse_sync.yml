@@ -32,6 +32,9 @@ jobs:
             assets/dyn/arts/skills
             assets/dyn/arts/ui/subprofessionicon
             assets/dyn/arts/profession_large_hub
+            assets/dyn/arts/items/icons
+            assets/dyn/arts/ui/storyreview/hubs/activity
+            assets/dyn/arts/ui/homebanners/zone
 
       # 3. Copy the specific directories from the temp folder to your repository
       - name: Copy Directories
@@ -41,12 +44,24 @@ jobs:
           mkdir -p skills
           mkdir -p subprofessionicon
           mkdir -p profession_large_hub
+          mkdir -p items
+          mkdir -p event_art
 
           # Copy contents (adjust paths as needed)
           cp -r temp-target-repo/assets/dyn/arts/charavatars/* charavatars
           cp -r temp-target-repo/assets/dyn/arts/skills/* skills
           cp -r temp-target-repo/assets/dyn/arts/ui/subprofessionicon/* subprofessionicon
           cp -r temp-target-repo/assets/dyn/arts/profession_large_hub/* profession_large_hub
+
+          # For the site's farming stages page: only the images it can use.
+          # Farmable materials' icons ...
+          cp temp-target-repo/assets/dyn/arts/items/icons/mtl_sl_*.png items
+          # ... side story pictures, from act40side on (reruns use the
+          # original's; older ones have already rerun) ...
+          find temp-target-repo/assets/dyn/arts/ui/storyreview/hubs/activity -regextype posix-extended \
+            -regex '.*/storyentrypic_act([4-9][0-9]|[1-9][0-9]{2,})side\.png' -exec cp -t event_art {} +
+          # ... and main story chapter banners.
+          cp temp-target-repo/assets/dyn/arts/ui/homebanners/zone/act*mainss_zone1.png event_art
 
           # Clean up the temporary repository folder
           rm -rf temp-target-repo
