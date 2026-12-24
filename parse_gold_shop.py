@@ -2,13 +2,18 @@
 """Maintain processed/gold_shop.json: the EN headhunting banners that decide
 which operators the Distinction ("gold") Certificate shop sells.
 
+EN and JP run the same banners, under ids that differ only in the language code,
+and JP's data usually arrives some hours sooner. So a banner is added as soon as
+JP has it, under its EN id and with its EN times worked out from JP's. Once
+excel-en/gacha_table.json has the banner too, everything there replaces JP's.
+
 Sources, by banner:
-  Kernel (all types)   excel-en/gacha_table.json lists the operators.
+  Kernel (all types)   gacha_table.json lists the operators.
   Recall (both pools)  same.
-  Normal Standard      operators only exist as pictures. The banner's sprites
-                       (gacha-en/, from fetch_gacha_images.py) include one name
+  Normal Standard      operators only exist as pictures. The JP banner's sprites
+                       (gacha-jp/, from fetch_gacha_images.py) include one name
                        plate per operator, which are read with local OCR and
-                       matched to operator names.
+                       matched to JP operator names.
                        Banners from before pictures were kept come from
                        gamedata-manual/gold_shop_history.csv instead.
   Corrections          gamedata-manual/gold_shop_overrides.csv. Wins over all.
@@ -16,6 +21,8 @@ Sources, by banner:
 Output: {"schema", "server", "banners": [...], "attention": [...]}, banners
 newest first. Operators are character ids. Each banner has:
   id, pool ("standard"/"kernel"), start, end (UTC)
+  estimated_times  true while start and end are worked out from JP's. Left out
+             once they come from EN's own data
   type       "normal"    rotating banner with one shop 6* and one shop 5*
              "locating"  player picks from `choices`, shop operators included
              "recall"    yearly; first 6* is a new one from `guarantee`. The
@@ -59,10 +66,12 @@ Banners are never dropped, even once the game data or CDN no longer has them,
 and a picture's reading is kept after its sprites are gone. The file is only
 written if something changed.
 
-Usage: parse_gold_shop.py [--images DIR ...] [--summary FILE]
+Usage: parse_gold_shop.py [--images DIR ...] [--summary FILE] [--await-pictures]
   --images   more folders of banner sprites to read (e.g. from git history), in
-             the layout of gacha-en/dyn/[[en]]/ui/gacha
+             the layout of gacha-jp/dyn/[[jp]]/ui/gacha
   --summary  write a commit message describing the changes to FILE
+  --await-pictures  the JP pictures may still be on their way: leave out a new
+             Standard banner that has none, instead of listing it under attention
 Reading pictures needs rapidocr and onnxruntime; without them, banners already
 read keep their stored reading.
 """
@@ -74,14 +83,16 @@ import json
 import re
 import sys
 import unicodedata
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 GACHA_PATH = Path("excel-en/gacha_table.json")
 CHARACTERS_PATH = Path("excel-en/character_table.json")
+JP_GACHA_PATH = Path("excel-jp/gacha_table.json")
+JP_CHARACTERS_PATH = Path("excel-jp/character_table.json")
 OVERRIDES_PATH = Path("gamedata-manual/gold_shop_overrides.csv")
 HISTORY_PATH = Path("gamedata-manual/gold_shop_history.csv")
-IMAGES_DIR = Path("gacha-en") / "dyn" / "[[en]]" / "ui" / "gacha"
+IMAGES_DIR = Path("gacha-jp") / "dyn" / "[[jp]]" / "ui" / "gacha"
 OUTPUT_PATH = Path("processed/gold_shop.json")
 
 # gachaRuleType -> (pool, type). A future third pool is a new line here.
@@ -108,10 +119,14 @@ IGNORED_TYPES = {"SINGLE", "LIMITED", "LINKAGE", "SPECIAL", "BACKFLOW", "11", "G
 # The first banner's openTime is a placeholder (1 Jan); EN launched on this day.
 EN_LAUNCH = datetime(2020, 1, 16, tzinfo=timezone.utc)
 
+# EN banners of the types above open and close this long after JP's. Only two of
+# them ever opened at another offset (a Kernel one 10 h, a Standard Recall 21 h).
+EN_AFTER_JP = timedelta(hours=16)
+
 CSV_FIELDS = ["banner_id", "shop_six", "shop_five", "off_six", "off_five_1", "off_five_2", "note"]
 
 # A plate's text must be at least this close to an operator's name, and this
-# much closer than to the runner-up. Worst real case so far: "Mtynar", 0.83.
+# much closer than to the runner-up, unless it is exactly the name.
 MIN_MATCH = 0.8
 MIN_MARGIN = 0.15
 
@@ -128,8 +143,10 @@ def fold(name: str) -> str:
 
 
 class Operators:
-    def __init__(self, table: dict):
-        self.names, self.rarity, self.by_name = {}, {}, {}
+    """5* and 6* operators by EN name, and by JP name for reading plates."""
+
+    def __init__(self, table: dict, jp_table: dict):
+        self.names, self.rarity, self.by_name, self.by_jp_name = {}, {}, {}, {}
         for char_id, char in table.items():
             rarity = int(str(char["rarity"]).removeprefix("TIER_"))
             # Unobtainable entries (Integrated Strategies stand-ins) share names
@@ -139,6 +156,8 @@ class Operators:
             self.names[char_id] = char["name"]
             self.rarity[char_id] = rarity
             self.by_name.setdefault(fold(char["name"]), []).append(char_id)
+            if char_id in jp_table:
+                self.by_jp_name.setdefault(fold(jp_table[char_id]["name"]), []).append(char_id)
 
     def name(self, char_id: str) -> str:
         return self.names.get(char_id, char_id)
@@ -156,15 +175,18 @@ class Operators:
         return ids[0]
 
     def closest(self, text: str, rarity: int) -> str | None:
-        """The operator whose name the OCR text is, or None if unsure."""
+        """The operator whose JP name the OCR text is, or None if unsure."""
         key = fold(text)
         if not key:
             return None
-        scores = sorted(
-            ((difflib.SequenceMatcher(None, key, name).ratio(), ids[0])
-             for name, ids in self.by_name.items() if name and self.rarity[ids[0]] == rarity),
-            reverse=True)
-        best, runner_up = scores[0], scores[1]
+        names = {name: ids[0] for name, ids in self.by_jp_name.items() if name and self.rarity[ids[0]] == rarity}
+        # A perfect reading needs no margin: some names are nearly the same as
+        # another one (Lin and Ling, SilverAsh and his alternate).
+        if key in names:
+            return names[key]
+        best, runner_up = sorted(
+            ((difflib.SequenceMatcher(None, key, name).ratio(), char_id) for name, char_id in names.items()),
+            reverse=True)[:2]
         if best[0] < MIN_MATCH or best[0] - runner_up[0] < MIN_MARGIN:
             return None
         return best[1]
@@ -321,6 +343,22 @@ def utc(epoch: int) -> str:
     return max(datetime.fromtimestamp(epoch, timezone.utc), EN_LAUNCH).strftime("%Y-%m-%dT%H:%MZ")
 
 
+def en_id(jp_id: str) -> str:
+    return jp_id.upper().replace("_JP_", "_EN_")
+
+
+def with_jp(pools: list, jp_pools: list) -> list:
+    """EN's banners, plus the ones only JP has so far as they will be on EN.
+    (JP's old NORMAL banners need no care: classify() knows Standard ones by
+    their EN name, so it ignores them.)"""
+    known = {p["gachaPoolId"] for p in pools}
+    shift = int(EN_AFTER_JP.total_seconds())
+    return pools + [
+        {**p, "gachaPoolId": en_id(p["gachaPoolId"]), "openTime": p["openTime"] + shift,
+         "endTime": p["endTime"] + shift, "estimated": True}
+        for p in jp_pools if en_id(p["gachaPoolId"]) not in known]
+
+
 def classify(pool: dict) -> tuple | None:
     """(pool, type), None if the banner doesn't matter here, or raises KeyError
     for a banner type never seen before."""
@@ -373,7 +411,7 @@ def normal_banner(base: dict, listed: dict | None, source: str, shop_five_source
 
 
 def build(pools: list, previous: dict, overrides: dict, history: dict, readings: dict,
-          ops: Operators) -> tuple[list, list]:
+          ops: Operators, await_pictures: bool = False) -> tuple[list, list]:
     banners, attention = {}, []
     # Banners the game data no longer has are rebuilt from the stored entry.
     current = {p["gachaPoolId"]: p for p in pools}
@@ -391,10 +429,11 @@ def build(pools: list, previous: dict, overrides: dict, history: dict, readings:
             if kind is None:
                 continue
             base = {"id": banner_id, "pool": kind[0], "type": kind[1],
-                    "start": utc(pool["openTime"]), "end": utc(pool["endTime"])}
+                    "start": utc(pool["openTime"]), "end": utc(pool["endTime"]),
+                    **({"estimated_times": True} if pool.get("estimated") else {})}
             meta = pool.get("dynMeta") or {}
         else:
-            base = {k: old[k] for k in ("id", "pool", "type", "start", "end")}
+            base = {k: old[k] for k in ("id", "pool", "type", "start", "end", "estimated_times") if k in old}
             meta = {}
 
         if base["type"] != "normal":
@@ -440,6 +479,9 @@ def build(pools: list, previous: dict, overrides: dict, history: dict, readings:
                 else:
                     listed, source, shop_five_source = recorded, "history", "history"
                     if not recorded and not (override and all(override[f] for f in CSV_FIELDS[1:6])):
+                        if await_pictures and not old and banner_id not in readings:
+                            print(f"{banner_id}: left out until its pictures arrive")
+                            continue
                         problems += image_problems or ["no picture to read its operators from"]
             banner = normal_banner(base, listed, source, shop_five_source, override, ops, problems)
             if image:
@@ -492,9 +534,15 @@ def describe(banner: dict, ops: Operators) -> str:
 def summarize(old: dict, new: list, old_attention: list, attention: list, ops: Operators) -> str:
     added = [b for b in new if b["id"] not in old]
     changed = [b for b in new if b["id"] in old and b != old[b["id"]]]
+    # Banners that only went from estimated to EN's own times.
+    timeless = lambda b: {k: v for k, v in b.items() if k not in ("start", "end", "estimated_times")}
+    confirmed = [b for b in changed if "estimated_times" in old[b["id"]] and "estimated_times" not in b
+                 and timeless(b) == timeless(old[b["id"]])]
+    changed = [b for b in changed if b not in confirmed]
     fresh = [a for a in attention if a not in old_attention]
     title = "Update gold_shop.json"
-    counts = [f"{len(items)} {word}" for items, word in ((added, "new"), (changed, "changed")) if items]
+    counts = [f"{len(items)} {word}" for items, word in (
+        (added, "new"), (changed, "changed"), (confirmed, "with EN times confirmed")) if items]
     if counts:
         title += ": " + ", ".join(counts)
     if attention:
@@ -503,6 +551,10 @@ def summarize(old: dict, new: list, old_attention: list, attention: list, ops: O
     for heading, items in (
         ("New banners", [f"{b['id']}: {describe(b, ops)}" for b in added]),
         ("Changed", [f"{b['id']}: {describe(b, ops)}" for b in changed]),
+        ("EN times confirmed", [f"{b['id']}: {b['start']} to {b['end']}"
+                                + ("" if b["start"] == old[b["id"]]["start"] and b["end"] == old[b["id"]]["end"]
+                                   else f" (estimate was {old[b['id']]['start']} to {old[b['id']]['end']})")
+                                for b in confirmed]),
         ("New in the attention list", [f"{a['id']}: {a['problem']}" for a in fresh]),
     ):
         if items:
@@ -516,10 +568,12 @@ def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--images", nargs="*", type=Path, default=[])
     parser.add_argument("--summary", type=Path)
+    parser.add_argument("--await-pictures", action="store_true")
     args = parser.parse_args()
 
-    ops = Operators(json.loads(CHARACTERS_PATH.read_text(encoding="utf-8")))
-    pools = json.loads(GACHA_PATH.read_text(encoding="utf-8"))["gachaPoolClient"]
+    ops = Operators(*(json.loads(p.read_text(encoding="utf-8")) for p in (CHARACTERS_PATH, JP_CHARACTERS_PATH)))
+    pools = with_jp(*(json.loads(p.read_text(encoding="utf-8"))["gachaPoolClient"]
+                      for p in (GACHA_PATH, JP_GACHA_PATH)))
     stored = json.loads(OUTPUT_PATH.read_text(encoding="utf-8")) if OUTPUT_PATH.exists() else {}
     previous = {b["id"]: b for b in stored.get("banners", [])}
 
@@ -542,7 +596,7 @@ def main() -> int:
     folders = {}
     for images_dir in [*args.images, IMAGES_DIR]:
         if images_dir.is_dir():
-            folders.update({f.name.upper(): f for f in sorted(images_dir.iterdir()) if f.name.startswith("double_en_")})
+            folders.update({en_id(f.name): f for f in sorted(images_dir.iterdir()) if f.name.startswith("double_jp_")})
     folders = {i: f for i, f in folders.items() if i in types}
     readings = {}
     if folders:
@@ -552,7 +606,7 @@ def main() -> int:
         else:
             readings = {i: read_banner(engine, f, ops) for i, f in folders.items()}
 
-    banners, attention = build(pools, previous, overrides, history, readings, ops)
+    banners, attention = build(pools, previous, overrides, history, readings, ops, args.await_pictures)
     output = {"schema": 1, "server": "en", "banners": banners, "attention": attention}
     for a in attention:
         print(f"ATTENTION {a['id']}: {a['problem']}")
