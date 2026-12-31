@@ -1,0 +1,53 @@
+name: Fetch M3 Rates
+
+# yituliu's mastery statistics (see fetch_m3_rates.py). Scheduled rather than
+# triggered by a push: the numbers live on their site and move a little all the
+# time. Weekly is plenty, as every commit here also rebuilds the website.
+# If the fetch fails or the numbers look wrong, nothing is committed and the
+# failed run emails whoever last edited this schedule.
+on:
+  schedule:
+    - cron: '0 6 * * 1'   # 06:00 UTC on Mondays
+  workflow_dispatch:
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+
+      - name: Fetch M3 Rates
+        run: python3 fetch_m3_rates.py
+
+      - name: Commit and Push Output
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "41898282+github-actions[bot]@users.noreply.github.com"
+
+          git add processed/m3_rates.json
+
+          if git diff --staged --quiet; then
+            echo "No changes to m3_rates.json. Nothing to commit."
+          else
+            echo "Changes found. Committing and pushing..."
+            git commit -m "Auto-update m3_rates.json from yituliu"
+
+            BRANCH=$(git rev-parse --abbrev-ref HEAD)
+            for attempt in 1 2 3 4 5; do
+              if git push origin "HEAD:$BRANCH"; then
+                break
+              fi
+              if [ "$attempt" -eq 5 ]; then
+                echo "Failed to push after 5 attempts."
+                exit 1
+              fi
+              # Another workflow likely pushed to the same branch first -- both
+              # only touch their own output file, so rebasing onto the new tip
+              # and retrying resolves the conflict.
+              echo "Push rejected (attempt $attempt/5), rebasing onto latest and retrying..."
+              git fetch origin "$BRANCH"
+              git rebase "origin/$BRANCH"
+            done
+          fi
