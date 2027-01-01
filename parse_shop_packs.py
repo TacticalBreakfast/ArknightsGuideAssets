@@ -520,6 +520,16 @@ def pack_name_variants(name: str) -> list:
     return list(dict.fromkeys(v for v in variants if v))
 
 
+SCHEDULED_ID_RE = re.compile(r"^GP_(.+)_\1_v\d+$")
+
+
+def scheduled_good_id(slot: dict):
+    """A shop slot's goodId. The one-time New Year and newcomer headhunting
+    packs are scheduled under a longer id than shopGPDataDict's:
+    GP_NpOne_8_NpOne_8_v1 is GP_NpOne_8."""
+    return SCHEDULED_ID_RE.sub(r"GP_\1", slot.get("param1") or "") or None
+
+
 def load_pack_good_ids():
     """(displayName -> [goodId], goodId -> {CN start dates on sale},
     goodId -> {(CN start date, CNY price)}) from excel-cn/shop_client_table.json.
@@ -550,13 +560,13 @@ def load_pack_good_ids():
         for group in entry.get("groupList") or []:
             for slot in group.get("dataList") or []:
                 if slot.get("cmd") == "GIFTPACKAGE":
-                    good_id = slot.get("param1")
+                    good_id = scheduled_good_id(slot)
                     price = gift.get("price") if gift.get("goodId") == good_id else None
                     add(good_id, entry.get("startDatetime"), price)
     for carousel in table.get("carousels") or []:
         for slot in carousel.get("items") or []:
             if slot.get("cmd") == "GIFTPACKAGE":
-                add(slot.get("param1"), slot.get("startTime"))
+                add(scheduled_good_id(slot), slot.get("startTime"))
     return by_name, sale_dates, sale_prices
 
 
@@ -601,7 +611,7 @@ def resolve_good_id_by_price(pack: dict, sale_prices: dict, claimed: set):
 
 
 def add_good_ids(packs: list, by_name: dict, sale_dates: dict, sale_prices: dict,
-                 en_pack_names: dict, name_translations: dict):
+                 en_pack_names: dict, name_translations: dict, gp_names: dict):
     """Fill goodId (and enName, from it) on every pack that lacks them,
     including packs kept from an earlier run. Name matching runs for every
     pack first, so the price fallback only picks among goodIds nobody else
@@ -623,8 +633,13 @@ def add_good_ids(packs: list, by_name: dict, sale_dates: dict, sale_prices: dict
         if not pack["goodId"]:
             unresolved.append(pack["name"])
         if not pack.get("enName"):
-            pack["enName"] = (en_pack_names.get(pack["goodId"]) if pack["goodId"] else None) \
-                or name_translations.get(pack["name"])
+            # This pack's own EN name, else EN's name for an earlier pack called
+            # the same: by the game's CN name first, as sources rename packs
+            # (the wiki's 新年组合包(2027) is the game's 罗德岛新年组合包).
+            names = [gp_names.get(pack["goodId"])] if pack["goodId"] else []
+            names += pack_name_variants(pack["name"])
+            pack["enName"] = en_pack_names.get(pack["goodId"]) or \
+                next((name_translations[n] for n in names if n in name_translations), None)
     return unresolved, by_price
 
 
@@ -1022,7 +1037,7 @@ def load_cn_schedule() -> dict:
         for group in entry.get("groupList") or []:
             for slot in group.get("dataList") or []:
                 if slot.get("cmd") == "GIFTPACKAGE":
-                    good_id = slot.get("param1")
+                    good_id = scheduled_good_id(slot)
                     if gift.get("goodId") == good_id:   # the shown time: when it really goes on sale
                         add(good_id, gift.get("showStartTs"), gift.get("showEndTs"), gift.get("price"))
                     else:
@@ -1030,7 +1045,7 @@ def load_cn_schedule() -> dict:
     for carousel in table.get("carousels") or []:
         for slot in carousel.get("items") or []:
             if slot.get("cmd") == "GIFTPACKAGE":
-                add(slot.get("param1"), slot.get("startTime"), slot.get("endTime"))
+                add(scheduled_good_id(slot), slot.get("startTime"), slot.get("endTime"))
     return out
 
 
@@ -1473,7 +1488,7 @@ def main():
     scraped_count = len(packs)
     packs, new_count, kept_count = merge_with_previous(packs, previous)
     unresolved, matched_by_price = add_good_ids(packs, good_ids_by_name, sale_dates, sale_prices,
-                                                en_pack_names, pack_name_translations)
+                                                en_pack_names, pack_name_translations, gp_names)
     check_output(packs, previous)
     packs.sort(key=lambda p: (p["startDate"], p["name"]))
     mtl_report = translate_pack_names(packs)
