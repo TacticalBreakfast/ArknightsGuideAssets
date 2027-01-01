@@ -1375,7 +1375,9 @@ def scrape_wiki(ctx: dict, cutoff: datetime):
     packs = []
     skipped = {"stale": 0, "non_cny": 0, "empty": 0, "uninteresting": 0}
     for block in blocks:
-        name = get_field(block, "名称")
+        # Some names continue on a second line ("调用凭证组合包\n(2026感谢庆典)");
+        # the first line is the name the earlier runs stored.
+        name = (get_field(block, "名称") or "").split("\n")[0].strip()
         start_date, end_date = parse_period(block)
         if not name or not start_date or not end_date:
             continue  # Not a real limited-time sale entry (e.g. malformed/edge block)
