@@ -25,6 +25,8 @@ The wiki scrape depends on:
   1. prts.wiki's wikitext staying in its current {{充值组合包/限时|...}} template
      shape. If wiki editors change the template's parameter names (名称/价格/
      期间/内容) or restructure the page's section headers, parsing breaks.
+     Line breaks don't matter (see split_fields). check_output stops the run
+     if names or known prices come out wrong.
   2. The r.jina.ai reader proxy. prts.wiki blocks non-China IPs outright --
      confirmed even robots.txt 403s from a non-China network -- so this can't
      be fetched directly from a GitHub Actions runner. r.jina.ai is a free,
@@ -174,12 +176,40 @@ def find_pack_blocks(section_text: str) -> list:
     return blocks
 
 
+def split_fields(block: str) -> dict:
+    """{field name: value} of one {{...|name=value|...}} template.
+
+    Fields end at the next "|" that belongs to this template, not at the end
+    of the line: since Jan 2027 the text arrives with a pack's fields sharing
+    lines ("|价格=128 |期间=..."). Values hold templates and links with "|" and
+    "=" of their own ({{名片头像|special 95|45px|link=...}}), hence the depth
+    count rather than a search for the next "|name="."""
+    parts, depth, start, i = [], 0, 2, 2
+    end = len(block) - 2   # without the block's own {{ and }}
+    while i < end:
+        two = block[i:i + 2]
+        if two in ("{{", "[["):
+            depth += 1
+            i += 2
+        elif two in ("}}", "]]"):
+            depth -= 1
+            i += 2
+        else:
+            if block[i] == "|" and depth == 0:
+                parts.append(block[start:i])
+                start = i + 1
+            i += 1
+    parts.append(block[start:end])
+    fields = {}
+    for part in parts[1:]:   # parts[0] is the template's name
+        name, eq, value = part.partition("=")
+        if eq:
+            fields[name.strip()] = value.strip()
+    return fields
+
+
 def get_field(block: str, field_name: str):
-    # Field values are always single-line in every pack observed on this
-    # page, so `.` (which doesn't match newlines) is deliberately used to
-    # stop at end-of-line rather than spilling into subsequent fields.
-    m = re.search(rf"\|{re.escape(field_name)}=(.*)", block)
-    return m.group(1).strip() if m else None
+    return split_fields(block).get(field_name)
 
 
 CN_DATETIME_RE = re.compile(r"(\d{4})/(\d{2})/(\d{2}) (\d{2}):(\d{2})")
@@ -627,6 +657,21 @@ def merge_with_previous(scraped: list, previous: list):
     return scraped + remaining, new_count, len(remaining)
 
 
+def check_output(packs: list, previous: list):
+    """Stops the run, before anything is written, when the result shows the
+    wiki text was misread: wiki markup in a pack's name, or no price on a pack
+    that had one. Packs are only ever added, so bad entries would stay in the
+    file after the parser was fixed (they had to be removed by hand in Jan 2027)."""
+    problems = [f"wiki markup in a pack name: {p['name'][:60]!r}" for p in packs
+                if re.search(r"[|\n]|\{\{|\}\}|\[\[|\]\]", p["name"])]
+    had_price = {pack_key(p) for p in previous if p.get("priceCNY") is not None}
+    problems += [f"lost its price: {p['name']} ({p['startDate'][:10]})" for p in packs
+                 if p.get("priceCNY") is None and pack_key(p) in had_price]
+    if problems:
+        raise RuntimeError(f"{len(problems)} problem(s), {OUTPUT_PATH} left as it was -- has the "
+                           "wiki's format changed?\n  " + "\n  ".join(problems))
+
+
 def load_previous_output() -> list:
     if not OUTPUT_PATH.exists():
         return []
@@ -846,6 +891,26 @@ def same_pack(a: dict, b: dict) -> bool:
 SIMILAR_NAME_RATIO = 0.7
 
 
+# One pack where the player picks the α, β or γ voucher is a single pack on the
+# wiki (and in the game), but three on yituliu, named 新年寻访组合包-α类 etc. and
+# holding a plain ten-pull permit, which overvalues them.
+PICK_ONE_VARIANT_RE = re.compile(r"\s*[-·]?\s*[αβγ]类?\s*$")
+
+
+def drop_pick_one_variants(yituliu: list, known: list):
+    """Leaves out yituliu's α/β/γ entries when `known` (the wiki's packs, or
+    ones already in our file) has the single pack. Returns (kept, dropped names)."""
+    def is_variant(y):
+        root = PICK_ONE_VARIANT_RE.sub("", y["name"])
+        return root != y["name"] and any(
+            pack_name_variants(k["name"])[-1] == pack_name_variants(root)[-1]
+            and abs((datetime.fromisoformat(k["startDate"]) -
+                     datetime.fromisoformat(y["startDate"])).days) <= MATCH_DAYS
+            and any(o.get("itemType") == "VOUCHER_CGACHA" for o in k["otherItems"])
+            for k in known)
+    return [y for y in yituliu if not is_variant(y)], [y["name"] for y in yituliu if is_variant(y)]
+
+
 def resolve_good_id_by_similar_name(pack: dict, schedule: dict, gp_names: dict):
     """yituliu sometimes misspells a name (技巧综合礼包 for 技巧集综合礼包,
     定向甄选组合包 for 定向甄选寻访组合包), so the exact-name match finds no
@@ -866,8 +931,8 @@ def resolve_good_id_by_similar_name(pack: dict, schedule: dict, gp_names: dict):
 
 
 def combine_sources(wiki: list, yituliu: list, by_name: dict, sale_dates: dict,
-                    schedule: dict, gp_names: dict):
-    """Returns (packs, report lines)."""
+                    schedule: dict, gp_names: dict, activities: dict):
+    """Returns (packs, report lines, yituliu dates corrected)."""
     report = []
     for p in wiki + yituliu:
         p["goodId"] = resolve_good_id(p["name"], datetime.fromisoformat(p["startDate"]), by_name, sale_dates)
@@ -877,28 +942,46 @@ def combine_sources(wiki: list, yituliu: list, by_name: dict, sale_dates: dict,
             if p["goodId"]:
                 report.append(f"{p['name']} ({p['startDate'][:10]}): yituliu's name matched to "
                               f"{gp_names[p['goodId']]} [{p['goodId']}] by similarity")
-    packs, used = [], set()
-    for w in wiki:
-        y = next((y for i, y in enumerate(yituliu) if i not in used and same_pack(w, y)), None)
-        if y is None:
-            w["contentsSource"] = "wiki"
-            packs.append(w)
-            continue
-        used.add(yituliu.index(y))
+
+    def merge(w, y):
         merged = dict(w, items=y["items"], otherItems=y["otherItems"], contentsSource="yituliu",
-                      goodId=w["goodId"] or y["goodId"], _paired=True)
+                      goodId=w["goodId"] or y["goodId"])
         if valued_contents(w) != valued_contents(y):
             merged["contentsConflict"] = True
             a, b = valued_contents(w), valued_contents(y)
             diff = {k: (a.get(k), b.get(k)) for k in set(a) | set(b) if a.get(k) != b.get(k)}
             report.append(f"{w['name']} ({w['startDate'][:10]}): wiki and yituliu disagree, using yituliu "
                           f"-- (wiki, yituliu): {diff}")
-        if w.get("priceCNY") != y.get("priceCNY"):
-            report.append(f"{w['name']} ({w['startDate'][:10]}): price ¥{w.get('priceCNY')} on the wiki, "
+        if w.get("priceCNY") is None:
+            merged["priceCNY"] = y.get("priceCNY")
+            report.append(f"{w['name']} ({w['startDate'][:10]}): no price on the wiki, "
+                          f"using yituliu's ¥{y.get('priceCNY')}")
+        elif w["priceCNY"] != y.get("priceCNY"):
+            report.append(f"{w['name']} ({w['startDate'][:10]}): price ¥{w['priceCNY']} on the wiki, "
                           f"¥{y.get('priceCNY')} on yituliu -- using the wiki's")
-        packs.append(merged)
-    packs += [y for i, y in enumerate(yituliu) if i not in used]
-    return packs, report
+        return merged
+
+    def pair(wiki_left, yituliu_left):
+        """Adds the packs both list; returns what's left of each."""
+        unmatched = []
+        for w in wiki_left:
+            i = next((i for i, y in enumerate(yituliu_left) if same_pack(w, y)), None)
+            if i is None:
+                unmatched.append(w)
+            else:
+                packs.append(merge(w, yituliu_left.pop(i)))
+        return unmatched, yituliu_left
+
+    # Twice: a yituliu date can be too far off to match until it's corrected
+    # from the CN schedule, which is only done for packs the wiki doesn't match.
+    packs = []
+    wiki_left, yituliu_left = pair(wiki, list(yituliu))
+    moved = snap_to_schedule(yituliu_left, schedule, activities)
+    wiki_left, yituliu_left = pair(wiki_left, yituliu_left)
+    for w in wiki_left:
+        w["contentsSource"] = "wiki"
+    packs += wiki_left + yituliu_left
+    return packs, report, moved
 
 
 # --- Source 3: CN game data, for packs neither source has ----------------------
@@ -956,11 +1039,11 @@ SNAP_DAYS = 14
 
 def snap_to_schedule(packs: list, schedule: dict, activities: dict) -> list:
     """yituliu's dates are sometimes off by days (全能开发者主题包: 11-01 there,
-    11-08 in the game). For packs only yituliu lists, take the sale window
-    from the CN schedule when it has one within SNAP_DAYS. Returns what moved."""
+    11-08 in the game). For yituliu packs the wiki doesn't match, take the sale
+    window from the CN schedule when it has one within SNAP_DAYS. Returns what moved."""
     moved = []
     for p in packs:
-        if p.get("contentsSource") != "yituliu" or p.get("_paired") or not p.get("goodId"):
+        if not p.get("goodId"):
             continue
         start = datetime.fromisoformat(p["startDate"])
         windows = [w for w in schedule.get(p["goodId"], []) if abs((w[0] - start).days) <= SNAP_DAYS]
@@ -1377,12 +1460,10 @@ def main():
 
     schedule = load_cn_schedule()
     gp_names = {g: (d.get("displayName") or "").strip() for g, d in load_gp_data().items()}
-    packs, conflicts = combine_sources(wiki_packs, yituliu_packs, good_ids_by_name, sale_dates,
-                                       schedule, gp_names)
-    moved = snap_to_schedule(packs, schedule, ctx["activities"])
-    for p in packs:
-        p.pop("_paired", None)
     previous = load_previous_output()
+    yituliu_packs, variants = drop_pick_one_variants(yituliu_packs, wiki_packs + previous)
+    packs, conflicts, moved = combine_sources(wiki_packs, yituliu_packs, good_ids_by_name, sale_dates,
+                                              schedule, gp_names, ctx["activities"])
     inferred, unknown = fill_from_game_data(packs, schedule, gp_names, cutoff,
                                             yituliu_all + previous + packs, ctx["activities"])
     packs += inferred
@@ -1391,6 +1472,7 @@ def main():
     packs, new_count, kept_count = merge_with_previous(packs, previous)
     unresolved, matched_by_price = add_good_ids(packs, good_ids_by_name, sale_dates, sale_prices,
                                                 en_pack_names, pack_name_translations)
+    check_output(packs, previous)
     packs.sort(key=lambda p: (p["startDate"], p["name"]))
     mtl_report = translate_pack_names(packs)
 
@@ -1414,6 +1496,8 @@ def main():
             f.write("source_failed=true\n")
     if moved:
         print(f"  {len(moved)} yituliu date(s) corrected from the CN schedule: {', '.join(moved)}")
+    if variants:
+        print(f"  {len(variants)} yituliu entries left out, one pick-one pack on the wiki: {', '.join(variants)}")
     for line in conflicts + yituliu_warnings:
         print(f"  CHECK: {line}")
     if inferred:
