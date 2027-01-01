@@ -4633,8 +4633,8 @@
   },
   {
     "name": "新年寻访组合包(2027)",
-    "enName": null,
-    "goodId": null,
+    "enName": "Rhodes Island Headhunting Pack",
+    "goodId": "GP_NpOne_8",
     "priceCNY": 168,
     "startDate": "2027-01-01T00:00:00+08:00",
     "endDate": "2027-01-15T03:59:00+08:00",
@@ -4671,7 +4671,7 @@
   },
   {
     "name": "新年组合包(2027)",
-    "enName": null,
+    "enName": "Rhodes Island Special Pack",
     "goodId": "GP_Once_527",
     "priceCNY": 198,
     "startDate": "2027-01-01T00:00:00+08:00",
