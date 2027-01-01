@@ -2173,7 +2173,7 @@
   },
   {
     "name": "创生因子组合包",
-    "enName": null,
+    "enName": "Genetic Genesis Pack",
     "goodId": "GP_Once_464",
     "priceCNY": 68,
     "startDate": "2026-07-10T12:00:00+08:00",
@@ -2288,7 +2288,7 @@
   },
   {
     "name": "沉沦秘境组合包",
-    "enName": null,
+    "enName": "Sunken Paradise Pack",
     "goodId": "GP_Once_465",
     "priceCNY": 168,
     "startDate": "2026-07-10T12:00:00+08:00",
@@ -2323,7 +2323,7 @@
   },
   {
     "name": "确定混沌寻访包",
-    "enName": null,
+    "enName": "Deterministic Chaos Headhunting Pack",
     "goodId": "GP_Once_461",
     "priceCNY": 6,
     "startDate": "2026-07-10T12:00:00+08:00",
@@ -2337,7 +2337,7 @@
       {
         "name": "确定性混沌寻访凭证",
         "id": "SINGLE_75_0_1_GACHA",
-        "enName": null,
+        "enName": "Deterministic Chaos Headhunting Permit",
         "category": "Headhunting",
         "count": 2,
         "itemType": "EXCLUSIVE_TKT_GACHA"
@@ -2348,7 +2348,7 @@
   },
   {
     "name": "确定混沌寻访组合包",
-    "enName": null,
+    "enName": "Deterministic Chaos Headhunting Bundle",
     "goodId": "GP_Once_462",
     "priceCNY": 58,
     "startDate": "2026-07-10T12:00:00+08:00",
@@ -2362,7 +2362,7 @@
       {
         "name": "确定性混沌十连寻访凭证",
         "id": "SINGLE_75_0_1_GACHA_10",
-        "enName": null,
+        "enName": "Deterministic Chaos Ten-roll Headhunting Permit",
         "category": "Headhunting",
         "count": 1,
         "itemType": "EXCLUSIVE_TKT_GACHA_10"
@@ -2454,7 +2454,7 @@
   },
   {
     "name": "公路长旅组合包",
-    "enName": null,
+    "enName": "Road Trip Pack",
     "goodId": "GP_Once_478",
     "priceCNY": 328,
     "startDate": "2026-08-01T12:00:00+08:00",
@@ -2534,7 +2534,7 @@
   },
   {
     "name": "夏日欢庆补给包（2026）",
-    "enName": null,
+    "enName": "Rhodes Island Festival Pack",
     "goodId": "GP_Once_476",
     "priceCNY": 128,
     "startDate": "2026-08-01T12:00:00+08:00",
@@ -2587,7 +2587,7 @@
   },
   {
     "name": "夏日清凉补给包（2026）",
-    "enName": null,
+    "enName": "Rhodes Island Coolness Pack",
     "goodId": "GP_Once_475",
     "priceCNY": 6,
     "startDate": "2026-08-01T12:00:00+08:00",
@@ -2628,7 +2628,7 @@
   },
   {
     "name": "安洁莉娜的手提箱",
-    "enName": null,
+    "enName": "Angelina's Briefcase",
     "goodId": "GP_Once_471",
     "priceCNY": 68,
     "startDate": "2026-08-01T12:00:00+08:00",
@@ -2697,7 +2697,7 @@
   },
   {
     "name": "热泉小憩组合包",
-    "enName": null,
+    "enName": "Hot Spring Reverie Pack",
     "goodId": "GP_Once_477",
     "priceCNY": 198,
     "startDate": "2026-08-01T12:00:00+08:00",
@@ -3641,7 +3641,7 @@
     "goodId": "GP_Once_503",
     "priceCNY": 12,
     "startDate": "2026-10-16T16:00:00+08:00",
-    "endDate": "2026-11-06T03:59:59+08:00",
+    "endDate": "2026-11-06T03:59:00+08:00",
     "event": {
       "id": "act4video",
       "name": "恒远津梁限时登录"
@@ -3702,7 +3702,7 @@
     "goodId": "GP_Once_515",
     "priceCNY": 198,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -3738,7 +3738,7 @@
     "goodId": "GP_Once_507",
     "priceCNY": 68,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -3767,7 +3767,7 @@
     "goodId": "GP_Once_518",
     "priceCNY": 68,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -3795,7 +3795,7 @@
     "goodId": "GP_Once_516",
     "priceCNY": 198,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -3859,7 +3859,7 @@
     "goodId": "GP_Once_517",
     "priceCNY": 328,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -3938,7 +3938,7 @@
     "goodId": "GP_Once_508",
     "priceCNY": 98,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4007,7 +4007,7 @@
     "goodId": "GP_Once_509",
     "priceCNY": 68,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4035,7 +4035,7 @@
     "goodId": "GP_Once_513",
     "priceCNY": 98,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4069,7 +4069,7 @@
     "goodId": "GP_Once_519",
     "priceCNY": 30,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4091,7 +4091,7 @@
     "goodId": "GP_Once_520",
     "priceCNY": 68,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4128,7 +4128,7 @@
     "goodId": "GP_Once_514",
     "priceCNY": 198,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4150,7 +4150,8 @@
         "count": 1
       }
     ],
-    "contentsSource": "yituliu"
+    "contentsSource": "yituliu",
+    "contentsConflict": true
   },
   {
     "name": "资深干员特训礼包",
@@ -4158,7 +4159,7 @@
     "goodId": "GP_Once_510",
     "priceCNY": 98,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4186,7 +4187,7 @@
     "goodId": "GP_Once_505",
     "priceCNY": 30,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4224,8 +4225,7 @@
       }
     ],
     "otherItems": [],
-    "contentsSource": "inferred",
-    "contentsInferredFrom": "辅助芯片礼包 2023-10-08"
+    "contentsSource": "wiki"
   },
   {
     "name": "近卫芯片礼包",
@@ -4233,7 +4233,7 @@
     "goodId": "GP_Once_504",
     "priceCNY": 30,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4271,8 +4271,7 @@
       }
     ],
     "otherItems": [],
-    "contentsSource": "inferred",
-    "contentsInferredFrom": "近卫芯片礼包 2026-10-09"
+    "contentsSource": "wiki"
   },
   {
     "name": "高级特训意向礼包",
@@ -4280,7 +4279,7 @@
     "goodId": "GP_Once_511",
     "priceCNY": 128,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4308,7 +4307,7 @@
     "goodId": "GP_Once_512",
     "priceCNY": 168,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4336,7 +4335,7 @@
     "goodId": "GP_Once_506",
     "priceCNY": 45,
     "startDate": "2026-11-01T12:00:00+08:00",
-    "endDate": "2026-11-29T03:59:59+08:00",
+    "endDate": "2026-11-29T03:59:00+08:00",
     "event": {
       "id": "act55side",
       "name": "时间啊，向前！"
@@ -4364,7 +4363,7 @@
     "goodId": "GP_Once_523",
     "priceCNY": 45,
     "startDate": "2026-11-08T16:00:00+08:00",
-    "endDate": "2026-12-06T03:59:59+08:00",
+    "endDate": "2026-12-06T03:59:00+08:00",
     "event": {
       "id": "act3autochess",
       "name": "卫戍协议:规程"
@@ -4428,7 +4427,7 @@
     "goodId": "GP_Once_411",
     "priceCNY": 24,
     "startDate": "2026-11-08T16:00:00+08:00",
-    "endDate": "2026-12-06T03:59:59+08:00",
+    "endDate": "2026-12-06T03:59:00+08:00",
     "event": {
       "id": "act3autochess",
       "name": "卫戍协议:规程"
@@ -4478,8 +4477,7 @@
         "category": "Skin"
       }
     ],
-    "contentsSource": "inferred",
-    "contentsInferredFrom": "变格形象组合包 2026-04-01"
+    "contentsSource": "wiki"
   },
   {
     "name": "米米子的照片集",
@@ -4487,7 +4485,7 @@
     "goodId": "GP_Once_409",
     "priceCNY": 6,
     "startDate": "2026-11-08T16:00:00+08:00",
-    "endDate": "2026-12-06T03:59:59+08:00",
+    "endDate": "2026-12-06T03:59:00+08:00",
     "event": {
       "id": "act3autochess",
       "name": "卫戍协议:规程"
@@ -4508,8 +4506,7 @@
         "category": "Unknown"
       }
     ],
-    "contentsSource": "inferred",
-    "contentsInferredFrom": "米米子的照片集 2026-04-01"
+    "contentsSource": "wiki"
   },
   {
     "name": "维维美的照片集",
@@ -4517,7 +4514,7 @@
     "goodId": "GP_Once_410",
     "priceCNY": 6,
     "startDate": "2026-11-08T16:00:00+08:00",
-    "endDate": "2026-12-06T03:59:59+08:00",
+    "endDate": "2026-12-06T03:59:00+08:00",
     "event": {
       "id": "act3autochess",
       "name": "卫戍协议:规程"
@@ -4538,8 +4535,7 @@
         "category": "Unknown"
       }
     ],
-    "contentsSource": "inferred",
-    "contentsInferredFrom": "维维美的照片集 2026-04-01"
+    "contentsSource": "wiki"
   },
   {
     "name": "月夜梦城资金箱",
@@ -4547,7 +4543,7 @@
     "goodId": "GP_Once_525",
     "priceCNY": 45,
     "startDate": "2026-12-02T12:00:00+08:00",
-    "endDate": "2026-12-16T03:59:59+08:00",
+    "endDate": "2026-12-16T03:59:00+08:00",
     "event": {
       "id": "act56side",
       "name": "星星不愿入睡"
@@ -4576,7 +4572,7 @@
     "goodId": "GP_Once_524",
     "priceCNY": 30,
     "startDate": "2026-12-02T12:00:00+08:00",
-    "endDate": "2026-12-16T03:59:59+08:00",
+    "endDate": "2026-12-16T03:59:00+08:00",
     "event": {
       "id": "act56side",
       "name": "星星不愿入睡"
@@ -4614,7 +4610,195 @@
       }
     ],
     "otherItems": [],
-    "contentsSource": "inferred",
-    "contentsInferredFrom": "术师芯片礼包 2026-07-10"
+    "contentsSource": "wiki"
+  },
+  {
+    "name": "新年寻访组合包·中坚",
+    "enName": "Headhunting Pack - Kernel",
+    "goodId": "GP_Once_526",
+    "priceCNY": 68,
+    "startDate": "2026-12-24T04:00:00+08:00",
+    "endDate": "2027-01-07T03:59:00+08:00",
+    "event": null,
+    "items": [
+      {
+        "id": "classic_gacha_10",
+        "name": "十连中坚寻访凭证",
+        "enName": "Ten-roll Kernel Headhunting Permit",
+        "count": 1
+      }
+    ],
+    "otherItems": [],
+    "contentsSource": "wiki"
+  },
+  {
+    "name": "新年寻访组合包(2027)",
+    "enName": null,
+    "goodId": null,
+    "priceCNY": 168,
+    "startDate": "2027-01-01T00:00:00+08:00",
+    "endDate": "2027-01-15T03:59:00+08:00",
+    "event": null,
+    "items": [],
+    "otherItems": [
+      {
+        "name": "α类新年寻访凭证（2027）",
+        "id": "2027recruitment10_1",
+        "enName": null,
+        "category": "Headhunting",
+        "count": 1,
+        "itemType": "VOUCHER_CGACHA"
+      },
+      {
+        "name": "β类新年寻访凭证（2027）",
+        "id": "2027recruitment10_2",
+        "enName": null,
+        "category": "Headhunting",
+        "count": 1,
+        "itemType": "VOUCHER_CGACHA"
+      },
+      {
+        "name": "γ类新年寻访凭证（2027）",
+        "id": "2027recruitment10_3",
+        "enName": null,
+        "category": "Headhunting",
+        "count": 1,
+        "itemType": "VOUCHER_CGACHA"
+      }
+    ],
+    "contentsSource": "wiki",
+    "mtlName": "New Year Headhunting Pack"
+  },
+  {
+    "name": "新年组合包(2027)",
+    "enName": null,
+    "goodId": "GP_Once_527",
+    "priceCNY": 198,
+    "startDate": "2027-01-01T00:00:00+08:00",
+    "endDate": "2027-01-15T03:59:00+08:00",
+    "event": null,
+    "items": [
+      {
+        "id": "4002",
+        "name": "至纯源石",
+        "enName": "Originite Prime",
+        "count": 51
+      },
+      {
+        "id": "4003",
+        "name": "合成玉",
+        "enName": "Orundum",
+        "count": 2100
+      },
+      {
+        "id": "7004",
+        "name": "十连寻访凭证",
+        "enName": "Ten-roll Headhunting Permit",
+        "count": 1
+      },
+      {
+        "id": "mod_unlock_token",
+        "name": "模组数据块",
+        "enName": "Module Data Block",
+        "count": 4
+      }
+    ],
+    "otherItems": [],
+    "contentsSource": "yituliu",
+    "mtlName": "New Year Pack"
+  },
+  {
+    "name": "高级特训组合包",
+    "enName": "Advanced Training Resource Pack",
+    "goodId": "GP_Once_528",
+    "priceCNY": 168,
+    "startDate": "2027-01-01T00:00:00+08:00",
+    "endDate": "2027-01-29T03:59:00+08:00",
+    "event": null,
+    "items": [
+      {
+        "id": "voucher_elite_II_5",
+        "name": "资深干员特训邀请函",
+        "enName": "Senior Operator Training Invitation Letter",
+        "count": 2
+      },
+      {
+        "id": "voucher_elite_II_6",
+        "name": "高级资深干员特训邀请函",
+        "enName": "Top Operator Training Invitation Letter",
+        "count": 1
+      }
+    ],
+    "otherItems": [],
+    "contentsSource": "yituliu"
+  },
+  {
+    "name": "时光缝具资金箱",
+    "enName": null,
+    "goodId": null,
+    "priceCNY": 45,
+    "startDate": "2027-01-05T12:00:00+08:00",
+    "endDate": "2027-01-19T03:59:00+08:00",
+    "event": null,
+    "items": [
+      {
+        "id": "4002",
+        "name": "至纯源石",
+        "enName": "Originite Prime",
+        "count": 13
+      },
+      {
+        "id": "4001",
+        "name": "龙门币",
+        "enName": "LMD",
+        "count": 300000
+      }
+    ],
+    "otherItems": [],
+    "contentsSource": "wiki",
+    "mtlName": "Time Tailor Funding Box"
+  },
+  {
+    "name": "术师芯片礼包",
+    "enName": "Caster Chip Pack",
+    "goodId": null,
+    "priceCNY": 30,
+    "startDate": "2027-01-05T12:00:00+08:00",
+    "endDate": "2027-01-19T03:59:00+08:00",
+    "event": null,
+    "items": [
+      {
+        "id": "3253",
+        "name": "术师双芯片",
+        "enName": "Caster Dualchip",
+        "count": 4
+      },
+      {
+        "id": "3251",
+        "name": "术师芯片",
+        "enName": "Caster Chip",
+        "count": 5
+      },
+      {
+        "id": "3303",
+        "name": "技巧概要·卷3",
+        "enName": "Skill Summary - 3",
+        "count": 45
+      },
+      {
+        "id": "3302",
+        "name": "技巧概要·卷2",
+        "enName": "Skill Summary - 2",
+        "count": 25
+      },
+      {
+        "id": "3301",
+        "name": "技巧概要·卷1",
+        "enName": "Skill Summary - 1",
+        "count": 10
+      }
+    ],
+    "otherItems": [],
+    "contentsSource": "wiki"
   }
 ]
